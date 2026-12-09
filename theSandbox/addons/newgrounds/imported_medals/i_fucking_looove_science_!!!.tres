@@ -16,7 +16,7 @@ image = SubResource("Image_qrdl4")
 
 [resource]
 script = ExtResource("1_agf1e")
-icon = SubResource("ImageTexture_w8vw7")
+icon = SubResource("ImageTexture_3mgmc")
 name = "i fucking looove science !!!"
 description = "create the research station"
 icon_url = "//apifiles.ngfiles.com/medals/59000/59400/82876_scientificmethod.webp"

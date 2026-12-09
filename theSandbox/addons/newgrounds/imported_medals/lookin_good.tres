@@ -16,7 +16,7 @@ image = SubResource("Image_3cap0")
 
 [resource]
 script = ExtResource("1_dkoel")
-icon = SubResource("ImageTexture_o2fdm")
+icon = SubResource("ImageTexture_mqj6o")
 name = "lookin' good"
 description = "equip a piece of armor"
 icon_url = "//apifiles.ngfiles.com/medals/59000/59400/82865_lookingood.webp"

@@ -16,7 +16,7 @@ image = SubResource("Image_vac8w")
 
 [resource]
 script = ExtResource("1_qot0n")
-icon = SubResource("ImageTexture_uyrqw")
+icon = SubResource("ImageTexture_6rxl6")
 name = "dude its just like minecraft !!"
 description = "grow and harvest a crop"
 icon_url = "//apifiles.ngfiles.com/medals/59000/59400/82871_dudeitsjustlikeminecraft.webp"
