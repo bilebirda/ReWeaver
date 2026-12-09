@@ -60,7 +60,7 @@ func chase(delta):
 
 	if (playerHidden==5):
 		$axis/AnimatedSprite2D.play("chillin"+str(randomTexture))
-		$axis.rotation = global_rotation
+		$axis.rotation = GlobalRef.camera.rotation
 		playerSpotted=false
 		playerHidden=0
 		

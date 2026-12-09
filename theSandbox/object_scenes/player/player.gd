@@ -1118,6 +1118,11 @@ func playerAnimation(dir,newVel,delta):
 			animationPlayer.play("walk")
 
 func eyeBallAnim(delta):
+	if airTime > 0.7 && !Stats.hasProperty("fallImmune"):
+		$PlayerLayers/eye/Pupil.scale = Vector2(0.5,0.5)
+	if airTime == 0:
+		$PlayerLayers/eye/Pupil.scale = Vector2(1,1)
+	
 	var glob = global_position - get_global_mouse_position()
 	var gay = glob.rotated(-GlobalRef.camera.rotation)
 	$PlayerLayers/eye/Pupil.offset = gay.normalized() * Vector2(-sprite.scale.x,-1)
@@ -1125,7 +1130,7 @@ func eyeBallAnim(delta):
 	# silly blink
 	blinkTick += delta * 60.0
 	if blinkTick > 120.0:
-		if randi() % 60 == 0:
+		if randi() % 90 == 0:
 			$PlayerLayers/eye.visible = false
 			blinkTick = -5.0
 			if randi() % 6 == 0:

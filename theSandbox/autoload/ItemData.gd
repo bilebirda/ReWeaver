@@ -439,6 +439,10 @@ var data = {
 	3229:load("res://items/trinket/mobility/feather/shinyFeather.tres"),
 	3230:load("res://items/trinket/curses/curseBlood.tres"),
 	
+	3231:load("res://items/vanity/miami/chickenMask.tres"),
+	3232:load("res://items/vanity/miami/miamiJacket.tres"),
+	3233:load("res://items/vanity/miami/miamiJeans.tres"),
+	
 	# chairs 6000 - 6049
 	6000:load("res://items/blocks/furniture/chairs/WoodenChair.tres"),
 	6001:load("res://items/blocks/furniture/chairs/Toilet.tres"),

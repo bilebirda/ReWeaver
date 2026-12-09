@@ -304,6 +304,8 @@ point_count = 4
 offsets = PackedFloat32Array(0, 0.36778846, 0.8870192)
 colors = PackedColorArray(1, 1, 1, 1, 0.045673072, 0.8091346, 1, 1, 0, 0.37508434, 0.67398864, 1)
 
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_62yky"]
+
 [sub_resource type="Curve" id="Curve_7pmm8"]
 _data = [Vector2(0, 0.558157), 0.0, 4.87009, 0, 0, Vector2(0.238971, 1), 0.0, 0.0, 0, 0, Vector2(1, 0), -3.50529, 0.0, 0, 0]
 point_count = 3
@@ -503,6 +505,11 @@ color_ramp = SubResource("Gradient_ffu50")
 scale = Vector2(1e-05, 1e-05)
 texture = ExtResource("15_76chl")
 offset = Vector2(0, -3)
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="." unique_id=1078226193]
+position = Vector2(10, 0)
+shape = SubResource("RectangleShape2D_62yky")
+disabled = true
 
 [node name="rotateRand" type="Node2D" parent="." unique_id=2136275191]
 
