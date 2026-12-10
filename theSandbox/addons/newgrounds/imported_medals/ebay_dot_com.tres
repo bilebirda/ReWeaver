@@ -11,12 +11,12 @@ data = {
 "width": 100
 }
 
-[sub_resource type="ImageTexture" id="ImageTexture_f1cf0"]
+[sub_resource type="ImageTexture" id="ImageTexture_0xj3u"]
 image = SubResource("Image_h3e7d")
 
 [resource]
 script = ExtResource("1_v71lk")
-icon = SubResource("ImageTexture_f1cf0")
+icon = SubResource("ImageTexture_0xj3u")
 name = "ebay dot com"
 description = "buy something at the shop"
 icon_url = "//apifiles.ngfiles.com/medals/59000/59400/82982_ebaydotcom.webp"

@@ -11,12 +11,12 @@ data = {
 "width": 100
 }
 
-[sub_resource type="ImageTexture" id="ImageTexture_hj6gm"]
+[sub_resource type="ImageTexture" id="ImageTexture_iq8kx"]
 image = SubResource("Image_yid1u")
 
 [resource]
 script = ExtResource("1_jb062")
-icon = SubResource("ImageTexture_hj6gm")
+icon = SubResource("ImageTexture_iq8kx")
 name = "amethyst geode"
 description = "dig down until you no longer can"
 icon_url = "//apifiles.ngfiles.com/medals/59000/59400/82872_amethystgeode.webp"

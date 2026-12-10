@@ -11,12 +11,12 @@ data = {
 "width": 100
 }
 
-[sub_resource type="ImageTexture" id="ImageTexture_831en"]
+[sub_resource type="ImageTexture" id="ImageTexture_upjax"]
 image = SubResource("Image_3mhds")
 
 [resource]
 script = ExtResource("1_5hmf4")
-icon = SubResource("ImageTexture_831en")
+icon = SubResource("ImageTexture_upjax")
 name = "get dressed"
 description = "find a vanity gift and open it"
 icon_url = "//apifiles.ngfiles.com/medals/59000/59400/82868_getdressed.webp"

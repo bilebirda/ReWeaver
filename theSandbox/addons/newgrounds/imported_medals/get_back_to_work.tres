@@ -11,12 +11,12 @@ data = {
 "width": 100
 }
 
-[sub_resource type="ImageTexture" id="ImageTexture_kwptj"]
+[sub_resource type="ImageTexture" id="ImageTexture_35tq3"]
 image = SubResource("Image_t476u")
 
 [resource]
 script = ExtResource("1_upm5i")
-icon = SubResource("ImageTexture_kwptj")
+icon = SubResource("ImageTexture_35tq3")
 name = "get back to work"
 description = "craft a workbench"
 icon_url = "//apifiles.ngfiles.com/medals/59000/59400/82863_getbacktoworkmistersquidward.webp"
