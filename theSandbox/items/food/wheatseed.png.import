@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://c4kcwxd5j3t1s"
-path="res://.godot/imported/wheatItem.png-7951a96d492afb6c2bd93218c8add58c.ctex"
+uid="uid://c51b33r0rj2ot"
+path="res://.godot/imported/wheatseed.png-3cb7a9bfa143bed7add01630202063c3.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://items/blocks/foliage/crops/wheatItem.png"
-dest_files=["res://.godot/imported/wheatItem.png-7951a96d492afb6c2bd93218c8add58c.ctex"]
+source_file="res://items/food/wheatseed.png"
+dest_files=["res://.godot/imported/wheatseed.png-3cb7a9bfa143bed7add01630202063c3.ctex"]
 
 [params]
 

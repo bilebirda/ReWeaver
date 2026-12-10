@@ -1,7 +1,7 @@
-[gd_resource type="Resource" script_class="ItemFood" load_steps=3 format=3 uid="uid://bn5okgowak8bi"]
+[gd_resource type="Resource" script_class="ItemFood" format=3 uid="uid://bn5okgowak8bi"]
 
-[ext_resource type="Script" path="res://item_resources/item_classes/ItemFood.gd" id="1_cmdp4"]
-[ext_resource type="Texture2D" uid="uid://c61bsxaf12uln" path="res://items/blocks/foliage/crops/lettuceItem.png" id="2_1tgnb"]
+[ext_resource type="Script" uid="uid://bipi0b3aogk21" path="res://item_resources/item_classes/ItemFood.gd" id="1_cmdp4"]
+[ext_resource type="Texture2D" uid="uid://c61bsxaf12uln" path="res://items/food/lettuceItem.png" id="2_1tgnb"]
 
 [resource]
 script = ExtResource("1_cmdp4")

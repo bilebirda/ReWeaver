@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://hmmrrpv2b21i"
-path="res://.godot/imported/lilyItem.png-46edfe3a09fb6c2c00559b1da9d52b6f.ctex"
+uid="uid://cot1oiaqk10bk"
+path="res://.godot/imported/soupUhh.png-f688f4910c243ddb5de5e87da5f49b42.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://items/blocks/foliage/flowers/lilyItem.png"
-dest_files=["res://.godot/imported/lilyItem.png-46edfe3a09fb6c2c00559b1da9d52b6f.ctex"]
+source_file="res://items/food/soupUhh.png"
+dest_files=["res://.godot/imported/soupUhh.png-f688f4910c243ddb5de5e87da5f49b42.ctex"]
 
 [params]
 

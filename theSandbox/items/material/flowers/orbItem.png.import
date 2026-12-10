@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cosakwl5ub3rv"
-path="res://.godot/imported/lettuceSeeds.png-83cd6fb685cc05b854c988ff656b6f97.ctex"
+uid="uid://dtbv3qjft4xjv"
+path="res://.godot/imported/orbItem.png-bc6763672acee4274e9e58e4ce0f829b.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://items/blocks/foliage/crops/lettuceSeeds.png"
-dest_files=["res://.godot/imported/lettuceSeeds.png-83cd6fb685cc05b854c988ff656b6f97.ctex"]
+source_file="res://items/material/flowers/orbItem.png"
+dest_files=["res://.godot/imported/orbItem.png-bc6763672acee4274e9e58e4ce0f829b.ctex"]
 
 [params]
 

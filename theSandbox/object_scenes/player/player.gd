@@ -1399,7 +1399,7 @@ func dieAndRespawn():
 	
 	# reset variables
 	healthComponent.clearAllStatus()
-	healthComponent.heal( int(healthComponent.maxHealth * 0.6) )
+	healthComponent.heal( int(healthComponent.maxHealth * 0.6), int(healthComponent.maxHealth * 0.9))
 	rotated = 0
 	sprite.visible = true
 	dead = false

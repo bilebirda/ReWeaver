@@ -42,19 +42,16 @@ var alreadyDead :bool = false
 
 func _ready():
 	health = maxHealth
-	
 	if parent == Player:
 		hunger = maxHunger
 	
 	statusEffects = []
 
-func heal(amount):
+func heal(amount, hungerAmount):
 	
 	if isPlayer:
 		amount = Stats.getBonusHealing(amount)
-		
-		hunger += amount*1.5
-		
+		hunger += hungerAmount
 		hunger = min(hunger,maxHunger)
 	
 	health += amount

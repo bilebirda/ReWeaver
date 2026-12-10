@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dtbv3qjft4xjv"
-path="res://.godot/imported/orbItem.png-83f0cc812ce833be7a0ae09ea24d7a1f.ctex"
+uid="uid://c5g0x0xmsk57f"
+path="res://.godot/imported/soupGreen.png-d3fdf2df7107cac7dbc4319e4d10f00f.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://items/blocks/foliage/moss/orbItem.png"
-dest_files=["res://.godot/imported/orbItem.png-83f0cc812ce833be7a0ae09ea24d7a1f.ctex"]
+source_file="res://items/food/soupGreen.png"
+dest_files=["res://.godot/imported/soupGreen.png-d3fdf2df7107cac7dbc4319e4d10f00f.ctex"]
 
 [params]
 

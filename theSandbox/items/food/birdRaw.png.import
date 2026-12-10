@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bhc2yx43ssv6d"
-path="res://.godot/imported/crystalitem.png-b657d69ba5553e6b2e8ae17929f0dccf.ctex"
+uid="uid://dqxenvxd4gac2"
+path="res://.godot/imported/birdRaw.png-52c5f4805d1cca471566f2e5e99b9974.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://items/blocks/foliage/rockFoliage/crystalitem.png"
-dest_files=["res://.godot/imported/crystalitem.png-b657d69ba5553e6b2e8ae17929f0dccf.ctex"]
+source_file="res://items/food/birdRaw.png"
+dest_files=["res://.godot/imported/birdRaw.png-52c5f4805d1cca471566f2e5e99b9974.ctex"]
 
 [params]
 

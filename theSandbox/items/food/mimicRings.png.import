@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bl85b0kuognjj"
-path="res://.godot/imported/potatoSeed.png-95dc914877dcbdce4405bf31af01bb26.ctex"
+uid="uid://ch31e04wglfkc"
+path="res://.godot/imported/mimicRings.png-f1c8d4c6ad38692b164377465a269bcb.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://items/blocks/foliage/crops/potatoSeed.png"
-dest_files=["res://.godot/imported/potatoSeed.png-95dc914877dcbdce4405bf31af01bb26.ctex"]
+source_file="res://items/food/mimicRings.png"
+dest_files=["res://.godot/imported/mimicRings.png-f1c8d4c6ad38692b164377465a269bcb.ctex"]
 
 [params]
 
