@@ -14,6 +14,7 @@ reloadSound = "gunReload3"
 itemName = "Flintlock Pistol"
 desc = "\"Lock n' FLint!\"
 damage: 10
-"
+fire rate: 2000.0
+fire spread: 0.01"
 texture = ExtResource("2_erv7t")
 maxStackSize = 1

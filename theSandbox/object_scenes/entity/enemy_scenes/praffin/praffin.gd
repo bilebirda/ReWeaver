@@ -26,8 +26,8 @@ func _physics_process(delta):
 
 func hunt(delta):
 	$HealthComponent.idleSound="praffin/aggro"
-	$HealthComponent.idleChance=5
-	$HealthComponent.idleRate=45
+	$HealthComponent.idleChance=0.3
+	$HealthComponent.idleRate=50
 	
 	var vel = getVelocity()
 	

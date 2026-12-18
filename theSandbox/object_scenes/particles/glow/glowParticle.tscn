@@ -1,0 +1,9 @@
+[gd_scene format=3 uid="uid://byvd628vkuno5"]
+
+[ext_resource type="Script" uid="uid://ch4ijuodn4qwq" path="res://object_scenes/particles/glow/glow_particle.gd" id="1_ngqu3"]
+[ext_resource type="Texture2D" uid="uid://dwc4i53redprg" path="res://object_scenes/particles/glow/glow.png" id="1_rouqv"]
+
+[node name="GlowParticle" type="Sprite2D" unique_id=66232939]
+z_index = 3
+texture = ExtResource("1_rouqv")
+script = ExtResource("1_ngqu3")

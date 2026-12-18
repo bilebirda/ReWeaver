@@ -1,0 +1,27 @@
+[gd_scene format=3 uid="uid://cnnnxxsin0m1v"]
+
+[ext_resource type="Texture2D" uid="uid://37dp204mlevt" path="res://items/weapons/throwingknives/knife.png" id="1_04e6t"]
+[ext_resource type="Script" uid="uid://kkupn75w0mjy" path="res://items/weapons/throwingknives/knife_destroy_particle.gd" id="2_tjd64"]
+
+[sub_resource type="Gradient" id="Gradient_6joou"]
+offsets = PackedFloat32Array(0.6, 1)
+colors = PackedColorArray(1, 1, 1, 1, 1, 1, 1, 0)
+metadata/_snap_enabled = true
+metadata/_snap_count = 5
+
+[node name="KnifeDestroyParticle" type="CPUParticles2D" unique_id=32487182]
+amount = 1
+texture = ExtResource("1_04e6t")
+speed_scale = 1.95
+direction = Vector2(0, -1)
+gravity = Vector2(0, 0)
+initial_velocity_min = 30.0
+initial_velocity_max = 60.0
+angular_velocity_min = 500.0
+angular_velocity_max = 1000.0
+tangential_accel_min = -100.0
+tangential_accel_max = 100.0
+angle_min = -360.0
+angle_max = 360.0
+color_ramp = SubResource("Gradient_6joou")
+script = ExtResource("2_tjd64")

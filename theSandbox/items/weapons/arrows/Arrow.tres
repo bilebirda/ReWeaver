@@ -3,8 +3,10 @@
 [ext_resource type="Script" uid="uid://bujh0nh87ewck" path="res://item_resources/item_classes/ItemArrow.gd" id="1_6m5rf"]
 [ext_resource type="Texture2D" uid="uid://cqtkayy2cs3q3" path="res://items/weapons/arrows/arrow.png" id="2_cdtts"]
 [ext_resource type="Script" uid="uid://b5p0tarxqtoru" path="res://object_scenes/specialResource/statusEffects/StatusInflictor.gd" id="2_gusia"]
+[ext_resource type="Texture2D" uid="uid://cxowfhrj1wfo3" path="res://items/weapons/arrows/arrowItem.png" id="4_t2gdx"]
 
 [resource]
 script = ExtResource("1_6m5rf")
+arrowTexture = ExtResource("2_cdtts")
 itemName = "Arrow"
-texture = ExtResource("2_cdtts")
+texture = ExtResource("4_t2gdx")

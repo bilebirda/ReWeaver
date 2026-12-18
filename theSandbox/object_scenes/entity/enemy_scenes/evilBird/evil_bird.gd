@@ -99,7 +99,7 @@ func waitForPlayer(delta):
 	$pointAtPlayer.target_position = to_local(GlobalRef.player.global_position)
 	if !$pointAtPlayer.is_colliding():
 		searchTicks += 1
-		if searchTicks > 10:
+		if searchTicks > 20:
 			playerSpotted = true
 			if playerHidden == -1:
 				SoundManager.playSound("enemy/bird/crow",global_position,0.6, 0.1)

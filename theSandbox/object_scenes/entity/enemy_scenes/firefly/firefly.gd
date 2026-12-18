@@ -18,10 +18,12 @@ func _process(delta):
 	if iTick == (30) && light == true:
 		setLight(0.0)
 		$AnimatedSprite2D.play("unlit")
+		$GlowParticle.hide()
 		light = false
 	if iTick == (60) && light == false:
 		setLight(1.0)
 		$AnimatedSprite2D.play("lit")
+		$GlowParticle.show()
 		light = true
 		iTick = 0
 	

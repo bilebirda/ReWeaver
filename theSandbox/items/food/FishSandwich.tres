@@ -15,6 +15,6 @@ healingAmount = 100
 eatTime = 1.6
 statusInflictors = Array[ExtResource("2_a5o16")]([SubResource("Resource_gxcic")])
 itemName = "Fish Sandwich"
-desc = "Gives BIG regen"
+desc = "gives major regeneration"
 texture = ExtResource("3_iim72")
 maxStackSize = 1

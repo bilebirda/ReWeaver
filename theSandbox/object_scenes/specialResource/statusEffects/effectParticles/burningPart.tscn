@@ -13,6 +13,7 @@ _data = [Vector2(0, 0), 0.0, 0.0, 0, 0, Vector2(0.23790322, 1), 0.0, 0.0, 0, 0, 
 point_count = 3
 
 [node name="BurningPart" type="CPUParticles2D" unique_id=991544947]
+z_index = 3
 amount = 5
 texture = ExtResource("1_xqge5")
 lifetime = 0.5

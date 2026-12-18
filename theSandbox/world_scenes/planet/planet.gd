@@ -96,7 +96,7 @@ func _process(delta):
 			orbitPeriod -= (PI * 2)
 	
 	tickAlive += 1
-		
+
 func reverseOrbitingParents():
 	if orbiting == null:
 		return
@@ -218,7 +218,7 @@ func editTiles(changeCommit,doneByPlayer:bool=false,multiplayer_from:int=0,packe
 		if changeCommit.size() == 0:
 			return
 		sendMultiplayerBlockUpdate(changeCommit,doneByPlayer,packetType)
-		
+
 
 func sendMultiplayerBlockUpdate(changeCommit,doneByPlayer,packetType:int = 0):
 	
@@ -244,7 +244,7 @@ func recieveMultiplayerBlockUpdate(packetData,sender:int):
 		DATAC.setTimeData(changeKey.x,changeKey.y,timeDictionary[changeKey]) 
 	
 	editTiles(packetData["changes"],packetData["doneByPlayer"],sender)
-	
+
 func setLight(x,y,level): ## Useful for settings dynamic moving lights
 	var currentLight = DATAC.getLightData(x,y)
 	if level >= abs(currentLight):

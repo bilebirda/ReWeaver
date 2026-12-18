@@ -14,7 +14,8 @@ func loadOptions():
 	musicSlider.value = Options.options["musicVolume"]
 	ambientSlider.value = Options.options["ambientVolume"]
 	rotationSlider.value = int(Options.options["cameraRotationOverwrite"] * 100.0)
-	
+	setAjText()
+	setBloodText()
 	setShadowText()
 	setAutosaveText()
 	
@@ -27,7 +28,29 @@ func loadOptions():
 	
 	#await get_tree().create_timer(2.0).timeout
 	changevsynctext()
-	
+
+func _on_aj_pressed():
+	Options.options["autoJump"] = !Options.options["autoJump"]
+	Options.applyOptions()
+	setAjText()
+
+func setAjText():
+	if Options.options["autoJump"]:
+		$ScrollContainer/g/buttons/autoJump.buttonText = "auto jump: true"
+	else:
+		$ScrollContainer/g/buttons/autoJump.buttonText = "auto jump: false"
+
+func _on_blood_pressed():
+	Options.options["blood"] = !Options.options["blood"]
+	Options.applyOptions()
+	setBloodText()
+
+func setBloodText():
+	if Options.options["blood"]:
+		$ScrollContainer/g/buttons/blood.buttonText = "blood: true"
+	else:
+		$ScrollContainer/g/buttons/blood.buttonText = "blood: false"
+
 func _on_dropshadow_pressed():
 	Options.options["showShadow"] = !Options.options["showShadow"]
 	Options.applyOptions()

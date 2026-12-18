@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://crdjj35fku0wx"
-path="res://.godot/imported/magicDinner.png-ae457df1607d0335745cc4230ea0f45c.ctex"
+uid="uid://dwc4i53redprg"
+path="res://.godot/imported/glow.png-b272da50ae44aa42b9e8ffc82c91ff59.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://items/food/magicDinner.png"
-dest_files=["res://.godot/imported/magicDinner.png-ae457df1607d0335745cc4230ea0f45c.ctex"]
+source_file="res://object_scenes/particles/glow/glow.png"
+dest_files=["res://.godot/imported/glow.png-b272da50ae44aa42b9e8ffc82c91ff59.ctex"]
 
 [params]
 

@@ -1,27 +1,27 @@
-[gd_scene load_steps=3 format=3 uid="uid://cwfai68rd0yb7"]
+[gd_scene format=3 uid="uid://cwfai68rd0yb7"]
 
-[ext_resource type="Script" path="res://item_resources/item_held_scenes/itemMultitile.gd" id="1_7exoc"]
+[ext_resource type="Script" uid="uid://d264ksvbsvhgh" path="res://item_resources/item_held_scenes/itemMultitile.gd" id="1_7exoc"]
 [ext_resource type="Texture2D" uid="uid://bbhygnshkya87" path="res://object_scenes/player/hand.png" id="2_uqm6t"]
 
-[node name="itemMultiTile" type="Node2D" node_paths=PackedStringArray("sprite", "handSprite")]
+[node name="itemMultiTile" type="Node2D" unique_id=1213529336 node_paths=PackedStringArray("sprite", "handSprite")]
 script = ExtResource("1_7exoc")
 sprite = NodePath("holder/sprite")
 handSprite = NodePath("holder/handSprite")
 
-[node name="holder" type="Node2D" parent="."]
+[node name="holder" type="Node2D" parent="." unique_id=1723770029]
 
-[node name="sprite" type="Sprite2D" parent="holder"]
+[node name="sprite" type="Sprite2D" parent="holder" unique_id=997465934]
 position = Vector2(4, -4)
 scale = Vector2(0.8, 0.8)
 
-[node name="handSprite" type="Sprite2D" parent="holder"]
+[node name="handSprite" type="Sprite2D" parent="holder" unique_id=1136759419]
 modulate = Color(1, 0.784314, 0.333333, 1)
 position = Vector2(2, -2)
 texture = ExtResource("2_uqm6t")
 
-[node name="preview" type="Node2D" parent="."]
+[node name="preview" type="Node2D" parent="." unique_id=447034895]
 
-[node name="Line2D" type="Line2D" parent="preview"]
+[node name="Line2D" type="Line2D" parent="preview" unique_id=511989960]
 position = Vector2(-4, -4)
 closed = true
 width = 2.0

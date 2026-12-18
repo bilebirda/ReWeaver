@@ -9,6 +9,8 @@ var defaultOptions :Dictionary= {
 	"cameraRotationOverwrite":-1.0,
 	"maxfps":60,
 	"vsync":1,
+	"autoJump":true,
+	"blood":true
 }
 
 var options :Dictionary = {}

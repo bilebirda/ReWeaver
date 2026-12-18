@@ -57,11 +57,12 @@ defense = 2
 loottable = SubResource("Resource_dtesg")
 moneyToDrop = 5
 idleSound = "praffin/idle"
-idleChance = 17
 hurtSound = "praffin/hurt"
 hurtVolume = 1.5
 deathSound = "praffin/die"
 deathVolume = 1.5
+showBlood = true
+bloodColor = Color(0.9048489, 0.93407243, 0.9649257, 1)
 
 [node name="swimmingDetector" parent="." unique_id=1504674440 instance=ExtResource("4_4a7ge")]
 

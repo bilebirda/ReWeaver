@@ -309,7 +309,7 @@ metadata/_custom_type_script = "uid://r4whpbtnhajq"
 [sub_resource type="Resource" id="Resource_ot1mr"]
 script = ExtResource("2_jpcmu")
 id = "apparition"
-weight = 5
+weight = 2
 metadata/_custom_type_script = "uid://r4whpbtnhajq"
 
 [sub_resource type="Resource" id="Resource_5e5dr"]

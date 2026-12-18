@@ -17,7 +17,7 @@
 [sub_resource type="Resource" id="Resource_ruqlv"]
 script = ExtResource("4_rlqay")
 id = 3095
-weight = 750
+weight = 550
 
 [sub_resource type="Resource" id="Resource_jagty"]
 script = ExtResource("4_rlqay")
@@ -185,6 +185,8 @@ hurtSound = "bird/hurt"
 hurtPitch = 0.1
 deathSound = "bird/die"
 deathPitch = 0.1
+showBlood = true
+bloodColor = Color(0.6392157, 0.07450981, 0, 1)
 
 [node name="DeleteMeOutsideOfChunk" parent="." unique_id=1968244034 instance=ExtResource("3_nn12s")]
 

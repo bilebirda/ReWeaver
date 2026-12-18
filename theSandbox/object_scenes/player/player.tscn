@@ -428,6 +428,23 @@ target_position = Vector2(0, 2)
 collision_mask = 17
 hit_from_inside = true
 
+[node name="FloorCastAJ" type="RayCast2D" parent="FloorAngles" unique_id=2136463976]
+target_position = Vector2(2, 12)
+collision_mask = 17
+hit_from_inside = true
+
+[node name="FrontAJ" type="RayCast2D" parent="FloorAngles" unique_id=1410486790]
+target_position = Vector2(12, 0)
+collision_mask = 17
+
+[node name="FrontAJ2" type="RayCast2D" parent="FloorAngles" unique_id=1772685356]
+target_position = Vector2(12, -12)
+collision_mask = 17
+
+[node name="FrontAJRev" type="RayCast2D" parent="FloorAngles" unique_id=541083917]
+target_position = Vector2(6, -8)
+collision_mask = 17
+
 [node name="CeilingAngles" type="Node2D" parent="." unique_id=966553610]
 
 [node name="cCast1" type="RayCast2D" parent="CeilingAngles" unique_id=1319328245]

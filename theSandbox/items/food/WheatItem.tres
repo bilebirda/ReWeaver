@@ -7,4 +7,3 @@
 script = ExtResource("1_okxjy")
 itemName = "Wheat"
 texture = ExtResource("2_0boha")
-maxStackSize = 99

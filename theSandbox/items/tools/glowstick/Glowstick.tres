@@ -6,8 +6,8 @@
 
 [resource]
 script = ExtResource("1_chyqr")
+speed = 200
 sceneToLoad = ExtResource("1_ywpv1")
 itemName = "Glowstick"
-desc = "throw me!"
+desc = "glows when thrown"
 texture = ExtResource("3_1psr1")
-maxStackSize = 99

@@ -16,8 +16,8 @@ healingAmount = 5
 particleColor = Color(0.913725, 0.713726, 0.0862745, 1)
 statusInflictors = Array[ExtResource("2_yar2i")]([SubResource("Resource_hnu38")])
 itemName = "Raw Egg"
-desc = "Tastes okay.
-Reduces defense. "
+desc = "\"Tastes okay\"
+reduces defense"
 texture = ExtResource("2_iiy3s")
-maxStackSize = 6
+maxStackSize = 40
 infiniteReach = true

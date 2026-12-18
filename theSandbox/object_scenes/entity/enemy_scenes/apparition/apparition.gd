@@ -31,6 +31,7 @@ func _physics_process(delta):
 func idle(delta):
 	rotationOrigin.rotation = getQuad(self) * (PI/2)
 	if getPlayerDistance() < 48:
+		SoundManager.playVariatedSound("enemy/apparition/appear",global_position,3,1.5,0.2)
 		teleport()
 	
 
@@ -69,6 +70,7 @@ func chase(delta):
 
 func vanishForGood():
 	state = 1
+	SoundManager.playVariatedSound("enemy/apparition/appear",global_position,3,1.5,0.2)
 	var tween = get_tree().create_tween()
 	tween.tween_property(sprite,"modulate:a",0.0,0.25)
 	await tween.finished

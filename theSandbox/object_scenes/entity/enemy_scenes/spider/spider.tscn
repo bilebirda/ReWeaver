@@ -78,8 +78,15 @@ maxHealth = 15
 defense = 4
 loottable = SubResource("Resource_igsjl")
 moneyToDrop = 8
+idleSound = "spider/idle"
+idleVolume = 0.5
+idlePitch = 0.5
+idleChance = 0.1
+idleRate = 1000
 hurtSound = "spider/hurt"
 deathSound = "spider/die"
+showBlood = true
+bloodColor = Color(0.27751514, 0.60544, 0.235683, 1)
 
 [node name="Hitbox" parent="." unique_id=266382136 node_paths=PackedStringArray("healthComponent", "colliderShape") instance=ExtResource("4_ei6ps")]
 healthComponent = NodePath("../HealthComponent")

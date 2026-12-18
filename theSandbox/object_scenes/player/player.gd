@@ -19,6 +19,7 @@ class_name Player
 
 var rotated = 0
 var rotationDelayTicks = 0
+var movementAngle: float = 0.08
 
 var gravity = 500
 
@@ -146,16 +147,7 @@ func _process(delta):
 	
 	tick+=1
 	
-	#### rough animations
-	
-	var movementAngle: float = 0.08
-	
 	var jumpStretch: float = 0.2
-	
-	if Input.is_action_pressed("move_left") && !Input.is_action_pressed("mouse_left") && !noClip: 
-		$PlayerLayers.rotation += -movementAngle
-	if Input.is_action_pressed("move_right") && !Input.is_action_pressed("mouse_left") && !noClip: 
-		$PlayerLayers.rotation += movementAngle
 	#var holdTick: int = 0
 	#if Input.is_action_just_pressed("jump"):
 		#$PlayerLayers.scale += Vector2(0,jumpStretch)
@@ -249,6 +241,8 @@ func _process(delta):
 			if invPacketTick > 25.0:
 				Network.send_p2p_packet(Network.lobby_host,{"packetType":"inventory","data":PlayerData.inventory},2)
 				invPacketTick = 0.0
+	
+	playerRotation()
 
 func _has_cursor_texture(cursor: AnimatedSprite2D) -> bool:
 	return is_instance_valid(cursor) and cursor.is_visible_in_tree() and cursor.sprite_frames != null 
@@ -324,6 +318,11 @@ func getProperRotationSource():
 	return shipOn.rotation
 
 func normalMovement(delta):
+	var dir = 0
+	dir = int(Input.is_action_pressed("move_right")) - int(Input.is_action_pressed("move_left"))
+	
+	if healthComponent.checkIfHasEffect("confused"):
+		dir *= -1
 	
 	setPlanetRotation()
 	var rotSource = getProperRotationSource() # should rotate to planet or ship
@@ -341,16 +340,11 @@ func normalMovement(delta):
 		playFootstepSound() # landing on floor sound effect
 	wasJustOnFloorEarlierActually = onFloor
 	
+	
 	if squishHeadUnderCeiling(): # reduce speed if squashed
 		speed *= 0.25
 	
 	var doubleTapped = false
-	
-	var dir = 0
-	dir = int(Input.is_action_pressed("move_right")) - int(Input.is_action_pressed("move_left"))
-	
-	if healthComponent.checkIfHasEffect("confused"):
-		dir *= -1
 	
 	if dir != 0:
 		var doubletapWindowSecs = (1.0/6.0) # NOTE: make this a setting?
@@ -371,6 +365,20 @@ func normalMovement(delta):
 	
 	if GlobalRef.chatIsOpen:
 		dir = 0
+		return
+		
+	var newVel = velocity.rotated(-rotSource)
+	
+	if Options.options["autoJump"]:
+			AJupd(dir)
+			if $FloorAngles/FloorCastAJ.is_colliding() and not $FloorAngles/FrontAJRev.is_colliding():
+				if $FloorAngles/FrontAJ2.is_colliding() and $FloorAngles/FrontAJ.is_colliding():
+					#print("ass2")
+					newVel.y = -120
+				elif $FloorAngles/FrontAJ.is_colliding():
+					#print("ass1")
+					newVel.y = -130
+					#playFootstepSound()
 	
 	var speedAdd :float= 0.0
 	match floorDetector.getFloorTile():
@@ -379,11 +387,12 @@ func normalMovement(delta):
 		106:
 			speedAdd = -GlobalRef.conveyorspeed
 	
-	var newVel = velocity.rotated(-rotSource)
+	
 	if beingKnockedback:
 		newVel.x = lerp(newVel.x, (dir * speed) + speedAdd, 1.0-pow(2.0,(-delta/0.4562))) # make framerate independent
 	else:
 		newVel.x = lerp(newVel.x, (dir * speed) + speedAdd, 1.0-pow(2.0,(-delta/0.04)))
+		#print("pee")
 	
 	########### DASH STUFF ############
 	if doubleTapped and canDash and dashDelaySecs <= 0 and Stats.hasProperty("dash"):
@@ -458,7 +467,7 @@ func normalMovement(delta):
 	if is_on_floor(): # prevents fall damage corner bug
 		airTime -= delta
 		airTime = max(airTime,0.0)
-	
+
 func WATERJUMPCAMERALETSGO(body,vel,rot,onFloor,delta):
 	# uses world to alter velocity
 	if !is_instance_valid(body):
@@ -694,7 +703,7 @@ func ladderMovement(delta):
 	if lastLadderDir != vdir:
 		lastLadderDir = vdir
 		sendMovementPacket(lastLadderDir,0,1)
-	
+
 func bedMovement(delta):
 	
 	velocity = Vector2.ZERO
@@ -711,7 +720,7 @@ func bedMovement(delta):
 	$PlayerLayers/eye.hide()
 	updateLight()
 	ensureCamPosition()
-	
+
 func inSpaceMovement(delta):
 	
 	if noClip:
@@ -844,7 +853,6 @@ func detachFromPlanet():
 	reparent(system.objectContainer)
 #endregion
 
-
 func ensureCamPosition():
 
 	cameraOrigin.position = Vector2(0,-40).rotated(GlobalRef.camera.rotation)
@@ -924,7 +932,6 @@ func swapSlot():
 	
 	if Input.is_action_pressed("mouse_left") and !heldItemAnim.usedUp:
 		heldItemAnim.onFirstUse()
-	
 
 func runItemProcess(delta):
 	
@@ -951,7 +958,6 @@ func runItemProcess(delta):
 		heldItemAnim.onNotUsing(delta)
 	
 	justswapped = false
-
 
 func setAllTrapdoors(tile:Vector2,replaceID:int,body):
 	var dick = {}
@@ -1115,6 +1121,11 @@ func flipPlayer(dir):
 	sprite.scale.x = dir
 	$itemWorldRotation.scale.x = dir
 
+func playerRotation():
+	var dir = int(Input.is_action_pressed("move_right")) - int(Input.is_action_pressed("move_left"))
+	if !noClip and !Input.is_action_pressed("mouse_left"): 
+		$PlayerLayers.rotation += movementAngle*dir
+
 func playerAnimation(dir,newVel,delta):
 	#improve this later
 	if healthComponent.checkIfHasEffect("frozen"):
@@ -1168,10 +1179,20 @@ func eyeBallAnim(delta):
 func setAllPlayerFrames(frame:int):
 	for obj in sprite.get_children():
 		obj.frame = frame
-		
+
 func getPlayerFrame():
 	return sprite.get_children()[0].frame
 
+func AJupd(dir):
+	$FloorAngles/FrontAJ.force_raycast_update()
+	$FloorAngles/FrontAJ2.force_raycast_update()
+	$FloorAngles/FrontAJRev.force_raycast_update()
+	$FloorAngles/FloorCastAJ.force_raycast_update()
+	
+	$FloorAngles/FrontAJ.target_position.x=12*dir
+	$FloorAngles/FrontAJ2.target_position.x=12*dir
+	$FloorAngles/FrontAJRev.target_position.x=12*dir
+	$FloorAngles/FloorCastAJ.target_position.x=2*dir
 
 func squishSprites(target):
 	for obj in sprite.get_children():
@@ -1180,10 +1201,8 @@ func squishSprites(target):
 			obj.scale.y = 1.0
 			obj.position.y = lerp(obj.position.y,3.0+(3.0*int(target!=1.0)),0.2 )
 
-
 func scrollBackgrounds(vel,delta):
 	Background.scroll(vel.rotated(-GlobalRef.camera.rotation)*-delta)
-
 
 func changeArmor():
 	

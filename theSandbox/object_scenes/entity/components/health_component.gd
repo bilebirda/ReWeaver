@@ -2,20 +2,20 @@ extends Node
 class_name HealthComponent
 
 ## COOL EXPORTS ##
-#self explanitory
+
 #@export_category("Main")
-@export var maxHealth :int= 100
+#self explanitory 
+@export var maxHealth :int= 100##haha minor spelling mistake dumbass
 
 #var maxHunger :int= 100
 
 #var hunger :int= 0
 var health :int= 0
-# simple knockback multiplier
-@export var knockbackResist :float = 1.0
+@export var knockbackResist :float = 1.0## simple knockback multiplier
 @export var defense :int = 0
 
-## list of items enemy will drop
-@export var loottable :Loot
+
+@export var loottable :Loot## list of items enemy will drop
 @export var moneyToDrop :int = 0
 
 @export var statusImmunities :Array[String] = []
@@ -23,8 +23,6 @@ var health :int= 0
 @onready var parent = get_parent()
 @export var isPlayer :bool = false
 @export var deleteOnDeath :bool = true
-
-@export var attackVolume :float = 0.5
 
 signal healthChanged
 signal smacked
@@ -34,10 +32,9 @@ signal died
 # status stuff
 var statusEffects :Array[StatusEffect] = []
 
-## Used for being immune to certain types of damage hitbox
-@export var damageTypeImmunities :Array = []
+@export var damageTypeImmunities :Array = []## Used for being immune to certain types of damage hitbox
 
-var god :bool= false # prevents damage and knockback if true
+var god :bool= false## prevents damage and knockback if true
 
 var alreadyDead :bool = false
 
@@ -45,30 +42,54 @@ var alreadyDead :bool = false
 var idleTick:int=0
 @export var idleSound:String= "null" ##Sound location relative to "enemy" folder. Example location: "praffin/idle" 
 @export var idleSoundCount:int= 4 ##Number of idle sounds (0 - x)
-@export var idleVolume:float= 1.0
-@export var idlePitch:float= 0.2
-@export var idleChance:int= 20 ##Chance to play idle sound. Bigger number = smaller chance
-@export var idleRate:int= 100
+@export var idleVolume:float= 1.0 ##Linear volume
+@export var idlePitch:float= 0.2 ##Random pitch
+@export var idleChance:float= 0.2 ##Chance to play idle sound. 0.0 = 0%, 1.0 = 100%
+@export var idleRate:int= 100 ##Time between idle sound rolls in ticks. Bigger number = longet time
 
 @export var hurtSound:String= "null" 
 @export var hurtSoundCount:int= 4
 @export var hurtVolume:float= 1.0
 @export var hurtPitch:float= 0.2
+@export var baseHurtVolume :float = 0.5 ##Volume of the base hurt sound
 
 @export var deathSound:String= "null"
 @export var deathSoundCount:int= 1
 @export var deathVolume:float= 1.0
 @export var deathPitch:float= 0.2
+@export var baseDeathVolume :float = 0.5 ##Volume of the base death sound
+
+@export_category("Blood")
+@export var showBlood :bool= false ##Whether or not to show blood
+@export var bloodColor :Color=Color(1.0, 1.0, 1.0) ##Color of blood
+@export var bloodAmount :int= 10 ##Amount of blood particles
+#@export var blood
+
+#func bleed():
+	##print("pee")
+	##if $".".get_parent().global_position == null:
+		##return
+	#if not Options.options["blood"] and not showBlood:
+		#return
+	#$blood.global_position = $".".get_parent().global_position
+	#var p = GlobalRef.currentPlanet
+	#var pos = p.posToTile(p.to_local($blood.global_position))
+	#var dir = p.DATAC.getPositionLookup(pos.x,pos.y)
+	#$blood.rotation = (PI/2) * dir
+	#$blood.emitting = true
 
 func _ready():
 	health = maxHealth
 	#if parent == Player:
 		#hunger = maxHunger
-	
 	statusEffects = []
+	
+	#if not Options.options["blood"] and not showBlood:
+		#return
+	#$blood.amount = bloodAmount
+	#$blood.modulate = bloodColor
 
 func heal(amount, hungerAmount):
-	
 	if isPlayer:
 		amount = Stats.getBonusHealing(amount)
 		#hunger += hungerAmount
@@ -76,8 +97,6 @@ func heal(amount, hungerAmount):
 	
 	health += amount
 	health = min(health,maxHealth)
-	
-	
 	
 	if isPlayer:
 		Indicators.damnPopup(amount,parent.global_position,"healPlayer")
@@ -88,6 +107,8 @@ func heal(amount, hungerAmount):
 	emit_signal("healthChanged")
 
 func damage(amount,area:Hurtbox=null,hitCrit:bool=false,source:String="idk",type:int=0):
+	#bleed()
+	
 	if hurtSound!="null":
 		SoundManager.playVariatedSound("enemy/"+hurtSound,parent.global_position,hurtSoundCount,hurtVolume,hurtPitch)
 	if isPlayer:
@@ -108,7 +129,7 @@ func damage(amount,area:Hurtbox=null,hitCrit:bool=false,source:String="idk",type
 	if god:
 		return
 	
-	SoundManager.playSound("enemy/attackEnemy",parent.global_position,attackVolume,0.2)
+	SoundManager.playSound("enemy/attackEnemy",parent.global_position,baseHurtVolume,0.2)
 	
 	var trueAmount = amount
 	var def = defense
@@ -195,8 +216,9 @@ func dealKnockback(amount:float,dir:Vector2,mult:float):
 			"position":parent.position,"velocity":parent.velocity})
 	
 func die(source:String="idk"):
+	
 	if deleteOnDeath:
-		SoundManager.playSound("enemy/killSquish",parent.global_position,0.5, 0.1 )
+		SoundManager.playSound("enemy/killSquish",parent.global_position,baseDeathVolume, 0.1 )
 		if deathSound!="null":
 			SoundManager.playVariatedSound("enemy/"+deathSound,parent.global_position,deathSoundCount,deathVolume,deathPitch)
 	emit_signal("died")
@@ -304,8 +326,9 @@ func clearAllStatus():
 func _process(delta):
 	if idleSound!="null":
 		idleTick+=1
-		if idleTick%idleRate==0 and randi()%idleChance==0:
+		if idleTick%idleRate==0 and randf()<idleChance:
 			SoundManager.playVariatedSound("enemy/"+idleSound,parent.global_position,idleSoundCount,idleVolume,idlePitch)
+			idleTick=0
 	var names = []
 	for effect in statusEffects:
 		if effect.time <= 0.0 and is_instance_valid(effect):

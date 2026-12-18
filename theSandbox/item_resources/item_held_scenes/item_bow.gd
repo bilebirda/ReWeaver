@@ -48,7 +48,9 @@ func fire(delta):
 	ins.damage = Stats.getRangedDamage(itemData.damage + i[0].damage)
 	ins.speed = itemData.velocity * i[0].velocityMultiplier
 	ins.statusInflictors = itemData.statusInflictors + i[0].statusInflictors
-	ins.tex = i[0].texture
+	ins.tex = i[0].arrowTexture
+	ins.texGlow = i[0].arrowGlowTexture
+	ins.flame = i[0].flame
 	ins.itemID = id
 	ins.planet = GlobalRef.currentPlanet
 	ins.dir = Vector2(1,0).rotated(origin.global_rotation - get_parent().get_parent().rotation)

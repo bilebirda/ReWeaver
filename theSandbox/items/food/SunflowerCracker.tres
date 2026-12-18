@@ -11,4 +11,4 @@ eatTime = 0.8
 particleColor = Color(0.890196, 0.52549, 0.341176, 1)
 itemName = "Sunflower Cracker"
 texture = ExtResource("2_0eigr")
-maxStackSize = 5
+maxStackSize = 20

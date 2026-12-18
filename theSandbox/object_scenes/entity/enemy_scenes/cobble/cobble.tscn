@@ -190,10 +190,13 @@ loottable = SubResource("Resource_6wfwh")
 moneyToDrop = 8
 idleSound = "cobble/idle"
 idleVolume = 0.5
+idleChance = 0.1
+idleRate = 200
 hurtSound = "cobble/hurt"
 hurtVolume = 0.8
 deathSound = "cobble/die"
 deathVolume = 0.8
+baseDeathVolume = 0.1
 
 [node name="Collider" type="CollisionShape2D" parent="." unique_id=289121731]
 shape = SubResource("RectangleShape2D_bsfip")

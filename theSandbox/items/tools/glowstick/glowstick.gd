@@ -15,11 +15,13 @@ func _process(delta):
 	
 	setVelocity(vel)
 	
-	if !landed:
-		if vel.x > 0:
-			sprite.rotate(64.0 * delta)
-		else:
-			sprite.rotate(-64.0 * delta)
+	#if !landed:
+		#if vel.x > 0:
+			##sprite.rotate(64.0 * delta)
+			#sprite.rotation+=(vel.x+vel.y)*0.5
+		#else:
+			##sprite.rotate(-64.0 * delta)
+			#sprite.rotation-=(vel.x+vel.y)*0.5
 	
 	var collider = move_and_collide(velocity*delta)
 	if collider:
@@ -30,3 +32,7 @@ func _process(delta):
 		queue_free()
 	
 	setLight(0.7)
+	
+	#if vel.y < 0:
+
+	sprite.rotation+=vel.x*0.1

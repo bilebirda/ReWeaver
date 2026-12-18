@@ -2,7 +2,10 @@
 
 [ext_resource type="Script" uid="uid://bipi0b3aogk21" path="res://item_resources/item_classes/ItemFood.gd" id="1_l8hky"]
 [ext_resource type="Script" uid="uid://b5p0tarxqtoru" path="res://object_scenes/specialResource/statusEffects/StatusInflictor.gd" id="2_1vxni"]
+[ext_resource type="Texture2D" uid="uid://bvgwleqkosa02" path="res://items/food/jelly.png" id="3_1vxni"]
 
 [resource]
 script = ExtResource("1_l8hky")
+desc = "\"Where did the fish go?\""
+texture = ExtResource("3_1vxni")
 metadata/_custom_type_script = "uid://bipi0b3aogk21"

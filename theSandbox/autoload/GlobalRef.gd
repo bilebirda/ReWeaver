@@ -109,7 +109,7 @@ func _process(delta):
 	var isNight :bool= isNight()
 	
 	currentTime = (globalTick % dayLength) / float(dayLength)
-	
+	#GlobalRef.currentTime * (PI*2) - (PI*0.5)
 	var wave = sin( ( currentTime * PI ) / 0.5 ) + 0.5
 	daylightMult = clamp( wave,0.0,1.0 )
 	

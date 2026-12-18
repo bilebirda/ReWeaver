@@ -14,7 +14,11 @@ void fragment() {
 	vec4 tex = texture(TEXTURE,UV);
 	vec4 new = tex;
 	
+	//tex.r*=0.5;
 	
+	//new.r = tex.r*1.125;
+	//new.g = tex.g*1.05;
+	//new.b = tex.b*1.115;
 	new.r = tex.r*1.125;
 	new.g = tex.g*1.05;
 	new.b = tex.b*1.115;
@@ -50,4 +54,3 @@ void fragment() {
 	}
 	
 }
-

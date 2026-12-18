@@ -13,9 +13,10 @@ seconds = 20.0
 script = ExtResource("1_7eoh4")
 healingAmount = 50
 eatTime = 2.0
-particleColor = Color(0.866667, 0.639216, 0.435294, 1)
+particleColor = Color(0.88235295, 0.7019608, 0.49803922, 1)
 statusInflictors = Array[ExtResource("2_ljydc")]([SubResource("Resource_11wch")])
 itemName = "Fish and Chips"
-desc = "Gives regen"
+desc = "gives regeneration
+\"Nice meal, innit?\""
 texture = ExtResource("2_ufmxc")
 maxStackSize = 1

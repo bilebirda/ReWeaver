@@ -1,6 +1,6 @@
 extends Enemy
 
-var flame: bool = false
+var flame: bool
 
 var damage :int= 3
 var speed :float= 10.0
@@ -11,6 +11,7 @@ var deletable = true
 var ticksTilDelete := 0.0
 
 var tex :Texture2D
+var texGlow :Texture2D
 
 var statusInflictors :Array[StatusInflictor] = []
 
@@ -20,7 +21,8 @@ var itemID :int= 3004
 
 func _ready():
 	
-	
+	$BurningPart.emitting = flame
+	$BurningPart/smoke.emitting = flame
 	SoundManager.playSound("items/bowFire",global_position,5.0,0.1)
 	#setVelocity(dir.normalized() * speed)
 	velocity = to_local(get_global_mouse_position()).normalized() * speed
@@ -29,7 +31,7 @@ func _ready():
 	$axis.rotation = velocity.angle()
 	
 	$axis/Arrow.texture = tex
-	
+	$axis/ArrowGlow.texture = texGlow
 	#await get_tree().create_timer(0.1).timeout
 	#$CollisionShape2D.disabled = false
 	#$axis/Arrow.visible = true
@@ -37,9 +39,7 @@ func _ready():
 
 func _process(delta):
 	
-	if flame==true:
-		$BurningPart.show()
-	else : $BurningPart.hide()
+	
 	
 	if state == 0:
 		fly(delta)
