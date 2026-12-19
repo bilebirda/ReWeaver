@@ -38,8 +38,6 @@ func _process(delta):
 		if GlobalRef.isNight() && GlobalRef.isFireflyNight && GlobalRef.globalTick % 45 == 0: 
 			playAmbient("ambient/fireflies"+str(randi()%8+1),0.03)
 		
-		
-		
 		var wet = (depth - 20.5) / 100.0
 		wet = clamp(wet,0.0,0.2)
 		
@@ -52,9 +50,9 @@ func _process(delta):
 		var musicCount = 8
 		if musicNode == null:
 			randomMusicTick += delta
-			if randomMusicTick >= 180:
+			if randomMusicTick >= 400:
 				var penis = randi() % musicCount
-				
+				randomMusicTick = 0
 				if GlobalRef.globalTick < 900:
 					penis = 3
 				if GlobalRef.isNight():
@@ -95,7 +93,7 @@ func _process(delta):
 		
 		if ambientNode == null:
 			randomAmbientTick += delta
-			if randomAmbientTick >= 2:
+			if randomAmbientTick >= 4:
 				if randi() % 2 == 0:
 					playAmbient("ambient/softwindnoloop",0.1)
 				else:

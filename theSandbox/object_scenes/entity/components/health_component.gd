@@ -62,32 +62,30 @@ var idleTick:int=0
 @export_category("Blood")
 @export var showBlood :bool= false ##Whether or not to show blood
 @export var bloodColor :Color=Color(1.0, 1.0, 1.0) ##Color of blood
-@export var bloodAmount :int= 10 ##Amount of blood particles
-#@export var blood
+#@export var bloodAmount :int= 10 ##Amount of blood particles
+@export var glowingBlood :bool= false ##Should the blood glow
+@onready var blood = preload("res://object_scenes/entity/components/blood.tscn")
 
-#func bleed():
-	##print("pee")
-	##if $".".get_parent().global_position == null:
-		##return
-	#if not Options.options["blood"] and not showBlood:
-		#return
-	#$blood.global_position = $".".get_parent().global_position
-	#var p = GlobalRef.currentPlanet
-	#var pos = p.posToTile(p.to_local($blood.global_position))
-	#var dir = p.DATAC.getPositionLookup(pos.x,pos.y)
-	#$blood.rotation = (PI/2) * dir
-	#$blood.emitting = true
+func bleed(damage:int,splash:bool):
+	if not (Options.options["blood"] and showBlood):
+		return
+	var ins = blood.instantiate()
+	
+	ins.amount = min(damage, 15)
+	if glowingBlood:
+		ins.z_index=3
+	if damage < 5 or not splash:
+		ins.splash = false
+	ins.position = get_parent().position
+	ins.global_rotation = GlobalRef.camera.rotation
+	ins.modulate = bloodColor
+	get_parent().get_parent().add_child(ins)
 
 func _ready():
 	health = maxHealth
 	#if parent == Player:
 		#hunger = maxHunger
 	statusEffects = []
-	
-	#if not Options.options["blood"] and not showBlood:
-		#return
-	#$blood.amount = bloodAmount
-	#$blood.modulate = bloodColor
 
 func heal(amount, hungerAmount):
 	if isPlayer:
@@ -107,7 +105,6 @@ func heal(amount, hungerAmount):
 	emit_signal("healthChanged")
 
 func damage(amount,area:Hurtbox=null,hitCrit:bool=false,source:String="idk",type:int=0):
-	#bleed()
 	
 	if hurtSound!="null":
 		SoundManager.playVariatedSound("enemy/"+hurtSound,parent.global_position,hurtSoundCount,hurtVolume,hurtPitch)
@@ -157,7 +154,6 @@ func damage(amount,area:Hurtbox=null,hitCrit:bool=false,source:String="idk",type
 		trueAmount = 0 # CANCEL all damage if immune
 	
 	health -= trueAmount
-	
 	health = max(health,0)
 	
 	if isPlayer:
@@ -169,7 +165,11 @@ func damage(amount,area:Hurtbox=null,hitCrit:bool=false,source:String="idk",type
 	emit_signal("smacked")
 	
 	if health <= 0:
+		bleed(trueAmount,true)
 		die(source)
+	else:
+		bleed(trueAmount,false)
+
 
 func damagePassive(amount,source:String="idk"): # does damage while ignoring defense
 	

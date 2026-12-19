@@ -19,11 +19,13 @@ func _process(delta):
 		setLight(0.0)
 		$AnimatedSprite2D.play("unlit")
 		$GlowParticle.hide()
+		#SoundManager.playSound("enemy/firefly/lightOff",global_position,0.1,0.05)
 		light = false
 	if iTick == (60) && light == false:
 		setLight(1.0)
 		$AnimatedSprite2D.play("lit")
 		$GlowParticle.show()
+		#SoundManager.playSound("enemy/firefly/lightOn",global_position,0.1,0.05)
 		light = true
 		iTick = 0
 	

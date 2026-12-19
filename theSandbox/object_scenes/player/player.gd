@@ -365,7 +365,6 @@ func normalMovement(delta):
 	
 	if GlobalRef.chatIsOpen:
 		dir = 0
-		return
 		
 	var newVel = velocity.rotated(-rotSource)
 	
@@ -392,7 +391,6 @@ func normalMovement(delta):
 		newVel.x = lerp(newVel.x, (dir * speed) + speedAdd, 1.0-pow(2.0,(-delta/0.4562))) # make framerate independent
 	else:
 		newVel.x = lerp(newVel.x, (dir * speed) + speedAdd, 1.0-pow(2.0,(-delta/0.04)))
-		#print("pee")
 	
 	########### DASH STUFF ############
 	if doubleTapped and canDash and dashDelaySecs <= 0 and Stats.hasProperty("dash"):

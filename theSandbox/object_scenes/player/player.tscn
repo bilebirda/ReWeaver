@@ -357,6 +357,8 @@ shape = SubResource("RectangleShape2D_8s1yf")
 
 [node name="HealthComponent" parent="." unique_id=35314270 instance=ExtResource("2_vteuo")]
 isPlayer = true
+showBlood = true
+bloodColor = Color(0.78039217, 0.5058824, 0.05882353, 1)
 
 [node name="HealthComponent" parent="HealthComponent" unique_id=1454045977 instance=ExtResource("2_vteuo")]
 isPlayer = true

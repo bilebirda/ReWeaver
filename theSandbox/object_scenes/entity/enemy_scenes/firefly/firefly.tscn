@@ -59,6 +59,13 @@ healthComp = NodePath("HealthComponent")
 [node name="HealthComponent" parent="." unique_id=31498015 instance=ExtResource("2_5j4s5")]
 maxHealth = 1
 loottable = SubResource("Resource_jmug5")
+idleSound = "firefly/idle"
+idleSoundCount = 2
+idleChance = 0.05
+deathSound = "firefly/die"
+showBlood = true
+bloodColor = Color(0.8862745, 0.94509804, 0.5019608, 1)
+glowingBlood = true
 
 [node name="DeleteMeOutsideOfChunk" parent="." unique_id=1917462085 instance=ExtResource("3_ypvk5")]
 

@@ -31,7 +31,7 @@ func _physics_process(delta):
 func idle(delta):
 	rotationOrigin.rotation = getQuad(self) * (PI/2)
 	if getPlayerDistance() < 48:
-		SoundManager.playVariatedSound("enemy/apparition/appear",global_position,3,1.5,0.2)
+		SoundManager.playVariatedSound("enemy/apparition/appear",global_position,3,2.5,0.2)
 		teleport()
 	
 

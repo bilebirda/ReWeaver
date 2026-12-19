@@ -56,12 +56,30 @@ var motd :Array[String]= [ # messages to display when opening the window
 	# end of original strings written by kaia
 	"macs are for dumbs and nerds and jocks",
 	"newgrounds 4ever",
+	# end of vanilla strings 
+	"haha pee from the nar !",
+	"have you ever reweaved with your life on the line?",
+	"we do not talk about the allegations...",
+	"did you know? 1981 was the year that",
+	"is this real?",
+	"haha sometimes",
+	"ummmm...",
+	"bobulate...",
+	"we pay our tribute to adam mc squinter...",
+	"...he was crushed by the urethra boulder",
+	"he was reduced... to a shape",
+	"he was pronounced dead, 10 seconds before the resquers arrived",
+	"if only...",
+	"knower without balls",
+	"i only say morning",
+	"this party sucks...",
+	"he eated him foot..."
 ]
 
 func _ready():
 	
 	var r = randi() % motd.size()
-	DisplayServer.window_set_title("waxweaver - " + motd[r])
+	DisplayServer.window_set_title("waxweaver: reweaved - " + motd[r])
 	
 	RenderingServer.set_default_clear_color(Color.BLACK)
 	

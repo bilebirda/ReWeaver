@@ -1,0 +1,77 @@
+[gd_scene format=3 uid="uid://o0fhhgrqeoyf"]
+
+[ext_resource type="Script" uid="uid://drea2m5eo0sdw" path="res://object_scenes/entity/components/blood.gd" id="1_ws31a"]
+[ext_resource type="Texture2D" uid="uid://nc80abwsj6jj" path="res://object_scenes/entity/components/blood.png" id="2_2fikp"]
+
+[sub_resource type="Gradient" id="Gradient_3nib5"]
+offsets = PackedFloat32Array(0.7279793, 1)
+colors = PackedColorArray(1, 1, 1, 1, 1, 1, 1, 0)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_weg4e"]
+atlas = ExtResource("2_2fikp")
+region = Rect2(0, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_a8fm5"]
+atlas = ExtResource("2_2fikp")
+region = Rect2(16, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_tqft8"]
+atlas = ExtResource("2_2fikp")
+region = Rect2(32, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_qgtn3"]
+atlas = ExtResource("2_2fikp")
+region = Rect2(48, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_poarx"]
+atlas = ExtResource("2_2fikp")
+region = Rect2(64, 0, 16, 16)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_4kxuq"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_weg4e")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_a8fm5")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_tqft8")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_qgtn3")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_poarx")
+}],
+"loop": 0,
+"name": &"default",
+"speed": 20.0
+}]
+
+[node name="blood" type="CPUParticles2D" unique_id=1139514687]
+light_mask = 8
+visibility_layer = 8
+z_as_relative = false
+amount = 10
+speed_scale = 3.0
+explosiveness = 0.7
+direction = Vector2(0, -1)
+spread = 180.0
+gravity = Vector2(0, 100)
+initial_velocity_min = 75.6
+initial_velocity_max = 75.6
+angular_velocity_min = -100.0
+angular_velocity_max = 100.0
+orbit_velocity_min = -0.1
+orbit_velocity_max = 0.1
+angle_min = -180.0
+angle_max = 180.0
+scale_amount_max = 2.5
+color_ramp = SubResource("Gradient_3nib5")
+script = ExtResource("1_ws31a")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=367179419]
+sprite_frames = SubResource("SpriteFrames_4kxuq")
+autoplay = "default"
