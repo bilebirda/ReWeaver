@@ -8,3 +8,4 @@ script = ExtResource("2_sadem")
 displayName = "Regeneration"
 icon = ExtResource("1_p8yse")
 description = "medium health regeneration!"
+type = 2

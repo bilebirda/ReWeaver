@@ -8,4 +8,5 @@ script = ExtResource("1_f7st7")
 displayName = "Fragile"
 icon = ExtResource("1_ut0hq")
 description = "defense halved!"
+type = 1
 dyeColor = Color(0.99999887, 0.92435837, 0.91719556, 1)

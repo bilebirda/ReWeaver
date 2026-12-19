@@ -19,7 +19,7 @@ class_name Player
 
 var rotated = 0
 var rotationDelayTicks = 0
-var movementAngle: float = 0.08
+var movementAngle: float = 0.05
 
 var gravity = 500
 

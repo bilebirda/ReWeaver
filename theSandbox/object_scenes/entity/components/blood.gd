@@ -3,6 +3,8 @@ extends CPUParticles2D
 @export var splash:bool=true
 
 func _ready() -> void:
+	
+	gravity = GlobalRef.getVectorFromCameraRotation()*100
 	one_shot = true
 	emitting = true
 	$AnimatedSprite2D.visible=splash

@@ -8,3 +8,4 @@ script = ExtResource("1_wjrmy")
 displayName = "Tough"
 icon = ExtResource("1_00p12")
 description = "increased defense!"
+type = 2

@@ -1,7 +1,7 @@
 extends Resource
 class_name StatusInflictor
 
-@export var effectName :String= ""
+@export var effectName :String= "" ## 
 @export var seconds :float= 2.0
 
 ## out of 100 ##

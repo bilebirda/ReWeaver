@@ -4,6 +4,7 @@ class_name StatusEffect
 @export var displayName :String= ""
 @export var icon :Texture2D
 @export var description :String = ""
+@export var type :int = 0 ##0 > normal; 1 > buff; 2 > debuff
 
 var healthComponent :HealthComponent
 var time := 1.0

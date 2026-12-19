@@ -10,5 +10,6 @@ rateInSeconds = 0.8
 displayName = "Poisoned"
 icon = ExtResource("1_lwdml")
 description = "you're poisoned!"
+type = 1
 dyeColor = Color(0.54902, 0.215686, 1, 1)
 particle = ExtResource("1_2q6v8")

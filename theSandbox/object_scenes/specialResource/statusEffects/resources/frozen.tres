@@ -8,4 +8,5 @@ script = ExtResource("1_g73vn")
 displayName = "Frozen"
 icon = ExtResource("1_by2gg")
 description = "you're unable to move!"
+type = 1
 dyeColor = Color(0.258824, 0.788235, 1, 1)

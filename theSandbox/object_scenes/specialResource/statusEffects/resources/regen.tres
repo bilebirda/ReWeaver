@@ -9,3 +9,4 @@ rateInSeconds = 3.0
 displayName = "Poor Regen"
 icon = ExtResource("1_u1qwj")
 description = "minor health regeneration!"
+type = 2

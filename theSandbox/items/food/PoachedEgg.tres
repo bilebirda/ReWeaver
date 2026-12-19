@@ -11,4 +11,3 @@ particleColor = Color(0.870588, 0.623529, 0.262745, 1)
 itemName = "Poached Egg"
 desc = "\"Tastes great\""
 texture = ExtResource("2_8g2el")
-maxStackSize = 10

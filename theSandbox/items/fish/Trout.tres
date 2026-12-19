@@ -10,5 +10,5 @@ healingAmount = 3
 eatTime = 1.2
 particleColor = Color(0.721569, 0.552941, 0.509804, 1)
 itemName = "Trout"
+desc = "\"Fish.\""
 texture = ExtResource("2_dsdah")
-maxStackSize = 99

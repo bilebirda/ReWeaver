@@ -72,7 +72,7 @@ var isFireflyNight:bool=true
 
 func _ready():
 	pass
-	
+
 func clearEverything():
 	player = null
 	camera = null
@@ -125,10 +125,15 @@ func _process(delta):
 		print("Day: ", dayCount, "; Moon Phase: ", moonPhase, "; Firefly Night: ", isFireflyNight)
 		
 		#print(moon)	
+
+func getVectorFromCameraRotation():
+	return Vector2.from_angle(camera.rotation+(PI/2))
+
 func isNight():
 	return currentTime > 0.5
 
 func _physics_process(delta):
+	
 	fastTick += 1
 	if fastTick >= 4:
 		globalTick += 1

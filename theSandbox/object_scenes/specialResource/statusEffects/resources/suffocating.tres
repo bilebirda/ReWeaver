@@ -9,4 +9,5 @@ rateInSeconds = 0.15
 displayName = "Suffocating"
 icon = ExtResource("1_8aixs")
 description = "you're unable to breathe!"
+type = 1
 dyeColor = Color(0.54902, 0.54902, 0.54902, 1)

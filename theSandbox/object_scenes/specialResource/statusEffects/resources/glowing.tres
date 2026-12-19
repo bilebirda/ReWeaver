@@ -9,4 +9,5 @@ lightAmount = 1.0
 displayName = "Glowing"
 icon = ExtResource("1_j17yk")
 description = "you glow in the dark!"
+type = 2
 dyeColor = Color(1.1, 1.1, 1.1, 1)

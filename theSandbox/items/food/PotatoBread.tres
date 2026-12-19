@@ -11,4 +11,3 @@ eatTime = 0.5
 particleColor = Color(0.839216, 0.705882, 0.466667, 1)
 itemName = "Potato Bread"
 texture = ExtResource("2_s6c4c")
-maxStackSize = 20

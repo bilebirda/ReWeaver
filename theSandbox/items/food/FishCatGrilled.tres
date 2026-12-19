@@ -10,4 +10,3 @@ healingAmount = 15
 particleColor = Color(0.882353, 0.701961, 0.498039, 1)
 itemName = "Grilled Fish"
 texture = ExtResource("2_l2un1")
-maxStackSize = 4

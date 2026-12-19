@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="ItemFood" format=3 uid="uid://dii7jhc6jrt8p"]
+
+[ext_resource type="Script" uid="uid://bipi0b3aogk21" path="res://item_resources/item_classes/ItemFood.gd" id="1_v06sx"]
+[ext_resource type="Script" uid="uid://b5p0tarxqtoru" path="res://object_scenes/specialResource/statusEffects/StatusInflictor.gd" id="2_6hhyo"]
+[ext_resource type="Texture2D" uid="uid://we6aepdom3h6" path="res://items/fish/goldfish.png" id="3_v06sx"]
+
+[resource]
+script = ExtResource("1_v06sx")
+healingAmount = 4
+eatTime = 1.2
+particleColor = Color(0.81960785, 0.49411765, 0.03529412, 1)
+itemName = "Goldfish"
+desc = "\"A snack that smiles back\""
+texture = ExtResource("3_v06sx")

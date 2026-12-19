@@ -5,6 +5,7 @@ var old :float = 0.0
 var yeah :bool = false
 
 func _ready():
+	$CPUParticles2D.one_shot = true
 	$CPUParticles2D.emitting = true
 	SoundManager.playSound("items/lightning",global_position,0.75,0.02)
 

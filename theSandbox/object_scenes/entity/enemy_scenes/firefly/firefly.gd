@@ -36,6 +36,13 @@ func _process(delta):
 		targetY = (randi() % 3) - 1
 		tick -= 0.016
 	
+	if getPlayerDistance()<25:
+		
+		targetX = (position.x-GlobalRef.player.position.x)*0.5
+		targetY = (position.y-GlobalRef.player.position.y)*0.5
+		if randi()%15==0:
+			SoundManager.playVariatedSound("enemy/firefly/idle",global_position,2,1.0,0.2)
+	
 	if !groundCast.is_colliding():
 		targetY = 1
 	if airCast.is_colliding():
@@ -59,5 +66,4 @@ func _process(delta):
 	
 	if getWater() > 0.5:
 		HC.damage(1)
-	
 	

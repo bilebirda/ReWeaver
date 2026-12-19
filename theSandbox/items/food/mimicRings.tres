@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="ItemFood" format=3 uid="uid://cqyvejrgl0f2m"]
+
+[ext_resource type="Script" uid="uid://bipi0b3aogk21" path="res://item_resources/item_classes/ItemFood.gd" id="1_mq1wg"]
+[ext_resource type="Script" uid="uid://b5p0tarxqtoru" path="res://object_scenes/specialResource/statusEffects/StatusInflictor.gd" id="2_kll4d"]
+
+[sub_resource type="Resource" id="Resource_rf400"]
+script = ExtResource("2_kll4d")
+effectName = "normalRegen"
+seconds = 50.0
+metadata/_custom_type_script = "uid://b5p0tarxqtoru"
+
+[resource]
+script = ExtResource("1_mq1wg")
+eatTime = 0.2
+particleColor = Color(0.7411765, 0.19607843, 0.1764706, 1)
+statusInflictors = Array[ExtResource("2_kll4d")]([SubResource("Resource_rf400")])
+itemName = "Mimic Rings"
+desc = "gives major regeneration
+\"They say these come from mimic trees\""
+metadata/_custom_type_script = "uid://bipi0b3aogk21"

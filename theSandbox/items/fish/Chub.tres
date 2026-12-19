@@ -16,7 +16,6 @@ eatTime = 2.5
 particleColor = Color(0.792157, 0.670588, 0.619608, 1)
 statusInflictors = Array[ExtResource("2_xda8o")]([SubResource("Resource_rrhkq")])
 itemName = "Chub"
-desc = "Will make you glow for 4 minutes
-"
+desc = "makes you glow temporarily
+\"Rhymths with chub\""
 texture = ExtResource("3_q5r28")
-maxStackSize = 99

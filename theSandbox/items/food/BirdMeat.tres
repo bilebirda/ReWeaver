@@ -19,5 +19,4 @@ itemName = "Raw Egg"
 desc = "\"Tastes okay\"
 reduces defense"
 texture = ExtResource("2_iiy3s")
-maxStackSize = 40
 infiniteReach = true

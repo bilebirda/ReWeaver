@@ -15,7 +15,6 @@ healingAmount = 5
 particleColor = Color(0.137255, 0.14902, 0.333333, 1)
 statusInflictors = Array[ExtResource("2_ctuud")]([SubResource("Resource_s0krv")])
 itemName = "Hearty Fish"
-desc = "Gives regeneration for 1 minute.
-"
+desc = "gives regeneration temporarily
+\"The scales shine with pearlscent colors\""
 texture = ExtResource("3_mmfd2")
-maxStackSize = 1

@@ -9,3 +9,4 @@ amount = 3
 displayName = "Good Regeneration"
 icon = ExtResource("1_atdpe")
 description = "major health regeneration!"
+type = 2

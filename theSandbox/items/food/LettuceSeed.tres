@@ -10,4 +10,3 @@ acceptableBlocks = Array[int]([35])
 descCanPlaceOn = "wet soil"
 itemName = "Lettuce Seeds"
 texture = ExtResource("2_yvmn0")
-maxStackSize = 99

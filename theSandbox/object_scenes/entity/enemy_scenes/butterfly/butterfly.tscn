@@ -4,7 +4,99 @@
 [ext_resource type="Script" uid="uid://cig82678q7hdb" path="res://object_scenes/entity/enemy_scenes/butterfly/butterfly.gd" id="1_w5qk2"]
 [ext_resource type="PackedScene" uid="uid://84sah16y8gwq" path="res://object_scenes/entity/components/delete_me_outside_of_chunk.tscn" id="2_8tlwt"]
 [ext_resource type="PackedScene" uid="uid://c05kukkqfrg40" path="res://object_scenes/entity/components/hitbox.tscn" id="2_xvx2u"]
+[ext_resource type="Script" uid="uid://bsqkusqbdik1c" path="res://object_scenes/specialResource/lootTables/LootTable.gd" id="3_4mice"]
 [ext_resource type="Texture2D" uid="uid://bnnsh6mhn68ql" path="res://object_scenes/entity/enemy_scenes/butterfly/spr.png" id="3_i0spi"]
+[ext_resource type="Script" uid="uid://le0x1mddfbgt" path="res://object_scenes/specialResource/lootTables/RollableItem.gd" id="4_vg8im"]
+
+[sub_resource type="Resource" id="Resource_255so"]
+script = ExtResource("4_vg8im")
+id = 3054
+amountMax = 3
+weight = 20
+metadata/_custom_type_script = "uid://le0x1mddfbgt"
+
+[sub_resource type="Resource" id="Resource_tgvj3"]
+script = ExtResource("4_vg8im")
+id = 3055
+amountMax = 3
+weight = 20
+metadata/_custom_type_script = "uid://le0x1mddfbgt"
+
+[sub_resource type="Resource" id="Resource_fuo8o"]
+script = ExtResource("4_vg8im")
+id = 3056
+amountMax = 3
+weight = 20
+metadata/_custom_type_script = "uid://le0x1mddfbgt"
+
+[sub_resource type="Resource" id="Resource_qfr0q"]
+script = ExtResource("4_vg8im")
+id = 3057
+amountMax = 3
+weight = 20
+metadata/_custom_type_script = "uid://le0x1mddfbgt"
+
+[sub_resource type="Resource" id="Resource_ar5of"]
+script = ExtResource("4_vg8im")
+id = 3058
+amountMax = 3
+weight = 20
+metadata/_custom_type_script = "uid://le0x1mddfbgt"
+
+[sub_resource type="Resource" id="Resource_iev3f"]
+script = ExtResource("4_vg8im")
+id = 3059
+amountMax = 3
+weight = 20
+metadata/_custom_type_script = "uid://le0x1mddfbgt"
+
+[sub_resource type="Resource" id="Resource_wknub"]
+script = ExtResource("4_vg8im")
+id = 3060
+amountMax = 3
+weight = 20
+metadata/_custom_type_script = "uid://le0x1mddfbgt"
+
+[sub_resource type="Resource" id="Resource_2shbn"]
+script = ExtResource("4_vg8im")
+id = 3061
+amountMax = 3
+weight = 20
+metadata/_custom_type_script = "uid://le0x1mddfbgt"
+
+[sub_resource type="Resource" id="Resource_83orf"]
+script = ExtResource("4_vg8im")
+id = 3062
+amountMax = 3
+weight = 20
+metadata/_custom_type_script = "uid://le0x1mddfbgt"
+
+[sub_resource type="Resource" id="Resource_qi0hr"]
+script = ExtResource("4_vg8im")
+id = 3063
+amountMax = 3
+weight = 20
+metadata/_custom_type_script = "uid://le0x1mddfbgt"
+
+[sub_resource type="Resource" id="Resource_ljvu0"]
+script = ExtResource("4_vg8im")
+id = 3064
+amountMax = 3
+weight = 20
+metadata/_custom_type_script = "uid://le0x1mddfbgt"
+
+[sub_resource type="Resource" id="Resource_sftyq"]
+script = ExtResource("4_vg8im")
+id = 3065
+amountMax = 3
+weight = 20
+metadata/_custom_type_script = "uid://le0x1mddfbgt"
+
+[sub_resource type="Resource" id="Resource_vr05j"]
+script = ExtResource("3_4mice")
+rollType = 2
+table = Array[ExtResource("4_vg8im")]([SubResource("Resource_255so"), SubResource("Resource_tgvj3"), SubResource("Resource_fuo8o"), SubResource("Resource_qfr0q"), SubResource("Resource_ar5of"), SubResource("Resource_iev3f"), SubResource("Resource_wknub"), SubResource("Resource_2shbn"), SubResource("Resource_83orf"), SubResource("Resource_qi0hr"), SubResource("Resource_ljvu0"), SubResource("Resource_sftyq")])
+metadata/_custom_type_script = "uid://bsqkusqbdik1c"
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_41jnv"]
 radius = 5.0
@@ -26,6 +118,7 @@ healthComp = NodePath("HealthComponent")
 
 [node name="HealthComponent" parent="." unique_id=1266444309 instance=ExtResource("1_d2671")]
 maxHealth = 1
+loottable = SubResource("Resource_vr05j")
 
 [node name="DeleteMeOutsideOfChunk" parent="." unique_id=879163062 instance=ExtResource("2_8tlwt")]
 

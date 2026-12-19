@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://vjemsf5g2neo"
-path="res://.godot/imported/upgradedZeus.png-553eafbd26b021801ae531ade01ba247.ctex"
+uid="uid://bl85b0kuognjj"
+path="res://.godot/imported/potato.png-eef4b296d58268a75aaf94ad524477a2.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://items/weapons/staffs/lightning/upgradedZeus.png"
-dest_files=["res://.godot/imported/upgradedZeus.png-553eafbd26b021801ae531ade01ba247.ctex"]
+source_file="res://items/food/potato.png"
+dest_files=["res://.godot/imported/potato.png-eef4b296d58268a75aaf94ad524477a2.ctex"]
 
 [params]
 

@@ -1,13 +1,13 @@
-[gd_scene load_steps=6 format=3 uid="uid://bh3ofcvtcs2ck"]
+[gd_scene format=3 uid="uid://bh3ofcvtcs2ck"]
 
-[ext_resource type="Script" path="res://items/weapons/staffs/lightning/lightningexplosion.gd" id="1_v6onb"]
+[ext_resource type="Script" uid="uid://ckfoej07lsy3i" path="res://items/weapons/staffs/lightning/lightningexplosion.gd" id="1_v6onb"]
 [ext_resource type="PackedScene" uid="uid://8jw6pruiu3cf" path="res://object_scenes/entity/components/hurtbox.tscn" id="1_vofra"]
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_j0fbk"]
 radius = 19.0
 
 [sub_resource type="Curve" id="Curve_bjt6o"]
-max_value = 6.0
+_limits = [0.0, 6.0, 0.0, 1.0]
 _data = [Vector2(0, 0), 0.0, 0.0, 0, 0, Vector2(0.0441176, 2.40634), -9.18931, -9.18931, 0, 0, Vector2(0.224265, 0), 0.0, 0.0, 0, 0, Vector2(0.356618, 3.6435), -5.46279, -5.46279, 0, 0, Vector2(0.4375, 0), 0.0, 0.0, 0, 0, Vector2(0.621323, 3.40786), 0.0, 0.0, 0, 0, Vector2(0.992647, 0), 0.0, 0.0, 0, 0]
 point_count = 7
 
@@ -16,43 +16,40 @@ interpolation_mode = 1
 offsets = PackedFloat32Array(0, 0.401639, 0.680328, 0.844262, 0.913934, 0.963115)
 colors = PackedColorArray(1, 1, 1, 1, 0.666667, 1, 1, 1, 0.298039, 0.792157, 1, 0.478431, 0.298039, 0.792157, 1, 0, 0.298039, 0.792157, 1, 0.478431, 0.298039, 0.792157, 1, 0)
 
-[node name="lightningexplosion" type="Node2D"]
+[node name="lightningexplosion" type="Node2D" unique_id=1581404918]
 script = ExtResource("1_v6onb")
 
-[node name="Hurtbox" parent="." instance=ExtResource("1_vofra")]
+[node name="Hurtbox" parent="." unique_id=740452538 instance=ExtResource("1_vofra")]
 damage = 30
 knockback = 4.0
 enemyName = "lightning"
 damageType = 2
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="Hurtbox"]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Hurtbox" unique_id=1492589100]
 shape = SubResource("CircleShape2D_j0fbk")
 
-[node name="Hurtbox2" parent="." instance=ExtResource("1_vofra")]
+[node name="Hurtbox2" parent="." unique_id=1767847704 instance=ExtResource("1_vofra")]
 enemyBox = false
 damage = 25
 knockback = 2.0
 enemyName = "lightning"
 damageType = 2
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="Hurtbox2"]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Hurtbox2" unique_id=174536891]
 shape = SubResource("CircleShape2D_j0fbk")
 
-[node name="CPUParticles2D" type="CPUParticles2D" parent="."]
-emitting = false
+[node name="CPUParticles2D" type="CPUParticles2D" parent="." unique_id=357587917]
 amount = 32
 lifetime = 0.7
-one_shot = true
-explosiveness = 0.71
+explosiveness = 0.9
 lifetime_randomness = 0.39
+direction = Vector2(0, 0)
 spread = 180.0
 gravity = Vector2(0, 0)
-initial_velocity_min = 27.4
-initial_velocity_max = 204.89
+initial_velocity_max = 49.62
 angular_velocity_min = -572.05
 angular_velocity_max = 562.19
-orbit_velocity_min = -1.0
-orbit_velocity_max = 1.0
+tangential_accel_max = 100.0
 angle_min = -720.0
 angle_max = 720.0
 scale_amount_curve = SubResource("Curve_bjt6o")

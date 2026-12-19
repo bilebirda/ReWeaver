@@ -12,9 +12,9 @@ seconds = 180.0
 [resource]
 script = ExtResource("1_1lagw")
 healingAmount = 5
+particleColor = Color(0.23529412, 0.36862746, 0.54509807, 1)
 statusInflictors = Array[ExtResource("2_4sc8c")]([SubResource("Resource_wt4xg")])
 itemName = "Bone Fish"
-desc = "Gives 5 defense for 3 minutes.
-"
+desc = "increases defence temporarily
+\"My bones itch\""
 texture = ExtResource("3_pbcia")
-maxStackSize = 1

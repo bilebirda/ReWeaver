@@ -10,6 +10,7 @@ rateInSeconds = 0.5
 displayName = "Burning"
 icon = ExtResource("1_8vup0")
 description = "you're on fire!"
+type = 1
 dyeColor = Color(0.25098, 0.121569, 0.113725, 1)
 particle = ExtResource("1_dde0c")
 incompatibleEffects = Array[String](["wet", "frozen"])

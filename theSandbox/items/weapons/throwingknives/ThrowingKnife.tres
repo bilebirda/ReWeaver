@@ -9,5 +9,5 @@ script = ExtResource("1_lsoor")
 speed = 400
 sceneToLoad = ExtResource("1_7vgn7")
 itemName = "Throwing Knife"
-desc = "damage: 8"
+desc = "damage: 6"
 texture = ExtResource("3_s8v7r")

@@ -102,7 +102,7 @@ func _process(delta):
 func playVariatedSound(file:String,globalPos:Vector2,soundCount:int=4,volumeLinear:float=1.0,pitchVariation:float=0.0):
 	playSound(file+str(randi()%soundCount),globalPos,volumeLinear,pitchVariation)
 
-func playSound(file:String,globalPos:Vector2,volumeLinear:float,pitchVariation:float=0.0,bus:String="SFX") -> void:
+func playSound(file:String,globalPos:Vector2,volumeLinear:float=1.0,pitchVariation:float=0.0,bus:String="SFX") -> void: ##"res://sound/"
 	
 	var ins = soundScene.instantiate()
 	ins.global_position = globalPos

@@ -13,4 +13,3 @@ itemName = "Bread Slice"
 desc = "\"Most default food ever!\"
 "
 texture = ExtResource("2_5ytry")
-maxStackSize = 25

@@ -10,6 +10,12 @@ var tick = 0
 var targetX :float= 0
 var targetY :float= -1
 
+var randVar :int=0
+
+func _ready():
+	randVar=randi()%5
+	spr.frame_coords.y=randVar
+
 func _physics_process(delta):
 	
 	state = int(abs(getWater())< 0.5)
@@ -53,7 +59,31 @@ func _physics_process(delta):
 	
 	floorRay.rotation = getWorldRot(self)
 
-
 func _on_health_component_smacked():
 	if randi() % 100 == 0:
 		SoundManager.playSound("items/fish",global_position,1.0)
+	
+	if not randi() % 3 == 0:
+		return
+	match randVar:
+		0:
+			dropItem(3240,1)
+		1:
+			dropItem(3091,1)
+		2:
+			dropItem(3219,1)
+		3:
+			dropItem(3241,1)
+		4:
+			dropItem(3218,1)
+	
+
+func dropItem(itemID,amount):
+	if itemID == -1:
+		return
+	var ins = BlockData.groundItemScene.instantiate()
+	ins.itemID = itemID
+	ins.amount = amount
+	ins.position = position
+	ins.droppedByEnemy = true
+	get_parent().call_deferred("add_child",ins)

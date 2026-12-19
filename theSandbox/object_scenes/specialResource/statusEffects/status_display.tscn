@@ -1,8 +1,14 @@
-[gd_scene load_steps=6 format=3 uid="uid://binbl27kyjbs7"]
+[gd_scene format=3 uid="uid://binbl27kyjbs7"]
 
 [ext_resource type="Texture2D" uid="uid://bt417epchjrs4" path="res://object_scenes/specialResource/statusEffects/playerDisplayIcon/poisoned.png" id="1_sov4t"]
-[ext_resource type="Script" path="res://object_scenes/specialResource/statusEffects/status_display.gd" id="1_tksxm"]
+[ext_resource type="Script" uid="uid://c58anpdig6r8c" path="res://object_scenes/specialResource/statusEffects/status_display.gd" id="1_tksxm"]
 [ext_resource type="FontFile" uid="uid://c3vw44vws5n61" path="res://zeeg/font/I-pixel-u.ttf" id="2_287t3"]
+[ext_resource type="Texture2D" uid="uid://cou7l245sao3u" path="res://object_scenes/specialResource/statusEffects/playerDisplayIcon/buff.png" id="3_lvjne"]
+[ext_resource type="Texture2D" uid="uid://dywqu8u4x8sgg" path="res://object_scenes/specialResource/statusEffects/playerDisplayIcon/debuff.png" id="4_37le5"]
+
+[sub_resource type="Gradient" id="Gradient_lvjne"]
+offsets = PackedFloat32Array(0.7279793, 1)
+colors = PackedColorArray(1, 1, 1, 1, 1, 1, 1, 0)
 
 [sub_resource type="LabelSettings" id="LabelSettings_qrpsd"]
 font = ExtResource("2_287t3")
@@ -16,13 +22,42 @@ outline_color = Color(0, 0, 0, 1)
 shadow_size = 3
 shadow_color = Color(0, 0, 0, 1)
 
-[node name="StatusDisplay" type="Node2D"]
+[node name="StatusDisplay" type="Node2D" unique_id=1954211480]
 script = ExtResource("1_tksxm")
 
-[node name="Sprite2D" type="Sprite2D" parent="."]
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=826965079]
 texture = ExtResource("1_sov4t")
 
-[node name="Label" type="Label" parent="."]
+[node name="TypeBuff" type="Sprite2D" parent="Sprite2D" unique_id=1507304830]
+visible = false
+texture = ExtResource("3_lvjne")
+
+[node name="TypeDebuff" type="Sprite2D" parent="Sprite2D" unique_id=372222880]
+visible = false
+texture = ExtResource("4_37le5")
+
+[node name="blood" type="CPUParticles2D" parent="Sprite2D" unique_id=1811966937]
+light_mask = 8
+visibility_layer = 8
+z_as_relative = false
+emitting = false
+amount = 10
+one_shot = true
+speed_scale = 3.0
+explosiveness = 1.0
+direction = Vector2(0, 0)
+spread = 180.0
+gravity = Vector2(0, 190)
+initial_velocity_min = 75.6
+initial_velocity_max = 75.6
+angular_velocity_min = -100.0
+angular_velocity_max = 100.0
+angle_min = -180.0
+angle_max = 180.0
+scale_amount_max = 2.5
+color_ramp = SubResource("Gradient_lvjne")
+
+[node name="Label" type="Label" parent="." unique_id=1538121768]
 offset_left = -76.0
 offset_top = -5.0
 offset_right = -5.0
@@ -30,7 +65,7 @@ offset_bottom = 5.0
 label_settings = SubResource("LabelSettings_qrpsd")
 horizontal_alignment = 2
 
-[node name="ColorRect" type="ColorRect" parent="."]
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1941931232]
 offset_left = -5.0
 offset_top = -5.0
 offset_right = 5.0
@@ -38,7 +73,7 @@ offset_bottom = 5.0
 mouse_filter = 1
 color = Color(1, 1, 1, 0)
 
-[node name="Label2" type="Label" parent="."]
+[node name="Label2" type="Label" parent="." unique_id=154110098]
 visible = false
 z_index = 425
 offset_left = -376.0

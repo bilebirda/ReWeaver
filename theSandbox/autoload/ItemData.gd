@@ -448,11 +448,15 @@ var data = {
 	3236:load("res://items/weapons/bullets/ironBullet.tres"),
 	3237:load("res://items/weapons/guns/minigun.tres"),
 	
+	3238:load("res://items/fish/jellyFish.tres"),
+	3239:load("res://items/fish/trictopus.tres"),
+	3240:load("res://items/fish/goldFish.tres"),
+	3241:load("res://items/fish/graySalmon.tres"),
+	3242:load("res://items/fish/eel.tres"),
 	
-	
-	
-	
-	
+	3243:load("res://items/food/plate.tres"),
+	3244:load("res://items/food/jelly.tres"),
+	#3245:load(),
 	
 	# chairs 6000 - 6049
 	6000:load("res://items/blocks/furniture/chairs/WoodenChair.tres"),

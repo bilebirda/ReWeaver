@@ -18,4 +18,3 @@ statusInflictors = Array[ExtResource("2_3tsrj")]([SubResource("Resource_0nt14")]
 itemName = "Magic Dinner"
 desc = "Gives 2x mana regen!!"
 texture = ExtResource("3_v0qco")
-maxStackSize = 1

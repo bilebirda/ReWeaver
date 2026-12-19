@@ -6,8 +6,7 @@
 
 [resource]
 script = ExtResource("1_cmdp4")
-eatTime = 0.1
+eatTime = 0.3
 particleColor = Color(0.729412, 0.819608, 0.462745, 1)
 itemName = "Lettuce"
 texture = ExtResource("2_1tgnb")
-maxStackSize = 50

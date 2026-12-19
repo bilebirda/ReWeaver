@@ -8,4 +8,4 @@ script = ExtResource("1_8wch7")
 displayName = "Focused"
 icon = ExtResource("1_lpcvs")
 description = "mana regeneration doubled!"
-dyeColor = Color(0.8622988, 0.9546096, 0.99999994, 1)
+type = 2

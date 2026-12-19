@@ -19,4 +19,3 @@ itemName = "Fish and Chips"
 desc = "gives regeneration
 \"Nice meal, innit?\""
 texture = ExtResource("2_ufmxc")
-maxStackSize = 1

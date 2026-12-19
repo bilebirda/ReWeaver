@@ -9,4 +9,5 @@ script = ExtResource("1_ptu26")
 displayName = "Confused"
 icon = ExtResource("1_iluip")
 description = "yu'oer cofnused !"
+type = 1
 particle = ExtResource("2_0vuys")
