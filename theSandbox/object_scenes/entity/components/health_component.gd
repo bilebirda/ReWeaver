@@ -74,10 +74,10 @@ func bleed(damage:int,splash:bool):
 	ins.amount = min(damage, 15)
 	if glowingBlood:
 		ins.z_index=3
-	if damage < 5 or not splash:
-		ins.splash = false
+	if damage >= 5 or splash:#splash is only shown if damage > 5 or is lethal
+		ins.splash = true
 	ins.position = get_parent().position
-	ins.global_rotation = GlobalRef.camera.rotation
+	ins.rotation = GlobalRef.camera.rotation
 	ins.modulate = bloodColor
 	get_parent().get_parent().add_child(ins)
 
@@ -163,6 +163,7 @@ func damage(amount,area:Hurtbox=null,hitCrit:bool=false,source:String="idk",type
 	
 	emit_signal("healthChanged")
 	emit_signal("smacked")
+	
 	
 	if health <= 0:
 		bleed(trueAmount,true)

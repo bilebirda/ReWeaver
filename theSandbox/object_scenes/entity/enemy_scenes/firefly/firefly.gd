@@ -14,20 +14,7 @@ var targetX :float= 0
 var targetY :float= -1
 
 func _process(delta):
-	iTick+=1
-	if iTick == (30) && light == true:
-		setLight(0.0)
-		$AnimatedSprite2D.play("unlit")
-		$GlowParticle.hide()
-		#SoundManager.playSound("enemy/firefly/lightOff",global_position,0.1,0.05)
-		light = false
-	if iTick == (60) && light == false:
-		setLight(1.0)
-		$AnimatedSprite2D.play("lit")
-		$GlowParticle.show()
-		#SoundManager.playSound("enemy/firefly/lightOn",global_position,0.1,0.05)
-		light = true
-		iTick = 0
+	
 	
 	var vel = getVelocity()
 	
@@ -65,5 +52,25 @@ func _process(delta):
 	airCast.target_position = Vector2(0,20).rotated( (PI/2) * getQuad(self) )
 	
 	if getWater() > 0.5:
-		HC.damage(1)
+		HC.damage(5)
 	
+	if GlobalRef.isNight():
+		iTick+=1
+		if iTick == (30) && light == true:
+			isLit(false)
+		if iTick == (60) && light == false:
+			isLit(true)
+			iTick=0
+	else:
+		isLit(false)
+
+func isLit(augh:bool):
+	light = augh
+	if augh:
+		setLight(1.0)
+		$AnimatedSprite2D.play("lit")
+		$GlowParticle.show()
+	else:
+		setLight(0.0)
+		$AnimatedSprite2D.play("unlit")
+		$GlowParticle.hide()

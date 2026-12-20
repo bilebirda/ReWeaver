@@ -52,6 +52,8 @@ loottable = SubResource("Resource_kh8ft")
 moneyToDrop = 30
 hurtSound = "flower/hurt"
 deathSound = "flower/die"
+showBlood = true
+bloodColor = Color(0.40392157, 0.61960787, 0.24705882, 1)
 
 [node name="swimmingDetector" parent="." unique_id=252867766 instance=ExtResource("4_6s8f7")]
 

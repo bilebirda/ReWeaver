@@ -43,6 +43,7 @@ func _ready():
 			
 		texture = tex
 	rotation = GlobalRef.camera.rotation
+	gravity = GlobalRef.getVectorFromCameraRotation()*100
 	one_shot = true
 	emitting = true
 

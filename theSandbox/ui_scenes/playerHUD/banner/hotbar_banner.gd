@@ -23,6 +23,7 @@ var longassstring :PackedStringArray
 var shopPosition :Vector2= Vector2.ZERO
 var screenshotTick :int = 0 # just to make sure screenshot gets delayed
 
+
 func _ready():
 	
 	GlobalRef.hotbar = self
@@ -58,6 +59,7 @@ func _ready():
 	if Saving.worldType == 2:
 		$Menu/CreativeMenu.show()
 		$Menu/creativetoggle.show()
+	
 
 func _process(delta):
 	if GlobalRef.cheatsEnabled:
@@ -117,6 +119,7 @@ func _process(delta):
 	
 	# death message
 	if is_instance_valid(deathTimer):
+		
 		$"Death Screen/respawn".text = "respawn in " + str( int(deathTimer.time_left) )
 	
 	# fps counter

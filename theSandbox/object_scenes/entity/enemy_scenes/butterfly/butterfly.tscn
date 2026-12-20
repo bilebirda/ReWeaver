@@ -119,6 +119,7 @@ healthComp = NodePath("HealthComponent")
 [node name="HealthComponent" parent="." unique_id=1266444309 instance=ExtResource("1_d2671")]
 maxHealth = 1
 loottable = SubResource("Resource_vr05j")
+showBlood = true
 
 [node name="DeleteMeOutsideOfChunk" parent="." unique_id=879163062 instance=ExtResource("2_8tlwt")]
 

@@ -10,5 +10,6 @@ healingAmount = 3
 eatTime = 1.5
 particleColor = Color(0.32156864, 0.49411765, 0.52156866, 1)
 itemName = "Trictopus"
-desc = "\"Just three tentacles... Tastes threediculous...\""
+desc = "\"Just three tentacles...
+Tastes threediculous...\""
 texture = ExtResource("3_oql1k")

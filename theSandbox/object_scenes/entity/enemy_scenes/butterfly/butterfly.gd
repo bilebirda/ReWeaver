@@ -5,6 +5,8 @@ extends Enemy
 @export var HC:HealthComponent
 @export var spr:Sprite2D
 
+var randVar:int=randi() % 6
+
 var tick :float= 0
 var tickAnim:int= 0
 var animTick = 0
@@ -13,7 +15,16 @@ var targetX :float= 0
 var targetY :float= -1
 
 func _ready():
-	spr.frame_coords.y = randi() % 12
+	match randVar:
+		0 : HC.bloodColor=Color("dea841ff")
+		1 : HC.bloodColor=Color("cc3333ff")
+		2 : HC.bloodColor=Color("da7a28ff")
+		3 : HC.bloodColor=Color("a1cb3dff")
+		4 : HC.bloodColor=Color("c65197ff")
+		5 : HC.bloodColor=Color("428dbfff")
+	if randi()%2==0:
+		randVar+=6
+	spr.frame_coords.y = randVar 
 	spr.frame_coords.x = randi() % 2
 
 func _process(delta):

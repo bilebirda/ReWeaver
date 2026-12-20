@@ -45,7 +45,7 @@ void fragment() {
 	outline += texture(lightingMask, UV + vec2(size.x, size.y)).a;
 	outline += texture(lightingMask, UV + vec2(-size.x, -size.y)).a;
 	outline += texture(lightingMask, UV + vec2(size.x, -size.y)).a;
-	outline = min(outline, 1.0);
+	outline = min(outline, 0.5);
 		
 		
 		

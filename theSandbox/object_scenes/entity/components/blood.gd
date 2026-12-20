@@ -1,6 +1,6 @@
 extends CPUParticles2D
 
-@export var splash:bool=true
+@export var splash:bool=false
 
 func _ready() -> void:
 	

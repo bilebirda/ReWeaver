@@ -9,6 +9,7 @@ script = ExtResource("1_l8hky")
 healingAmount = 5
 eatTime = 0.5
 particleColor = Color(0.12156863, 0.043137256, 0.6039216, 1)
+itemName = "Jelly"
 desc = "\"Where did the fish go?\""
 texture = ExtResource("3_1vxni")
 metadata/_custom_type_script = "uid://bipi0b3aogk21"

@@ -15,6 +15,7 @@ healingAmount = 5
 particleColor = Color(0.23529412, 0.36862746, 0.54509807, 1)
 statusInflictors = Array[ExtResource("2_4sc8c")]([SubResource("Resource_wt4xg")])
 itemName = "Bone Fish"
-desc = "increases defence temporarily
+desc = "increases defence 
+temporarily
 \"My bones itch\""
 texture = ExtResource("3_pbcia")
