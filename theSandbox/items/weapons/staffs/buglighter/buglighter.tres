@@ -11,13 +11,12 @@ summoningObject = ExtResource("3_ombsn")
 delay = 0.6
 ejectPower = 50
 emissiveTex = ExtResource("1_470px")
-manaCost = 15
+manaCost = 25
 useStaffOffset = false
-addPlayerSpeed = true
 summonSound = "items/magic/buglighter0"
 itemName = "Buglighter"
 desc = "damage: 9
-cost: 15 mana
+cost: 25 mana
 summons lightbugs that can
 pierce up to 1 target
 \"Night's lights\""

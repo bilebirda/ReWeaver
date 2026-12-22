@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://ibft2mrnfsb5"]
+
+[ext_resource type="Texture2D" uid="uid://dgwmatj4fuyxj" path="res://items/weapons/staffs/firebolt/ringShadow.png" id="1_84h5d"]
+[ext_resource type="Script" uid="uid://b43gxjume3u50" path="res://items/weapons/staffs/firebolt/shadow.gd" id="2_dm4lb"]
+
+[node name="spr" type="Sprite2D" unique_id=36197623]
+z_index = 2
+z_as_relative = false
+texture = ExtResource("1_84h5d")
+script = ExtResource("2_dm4lb")

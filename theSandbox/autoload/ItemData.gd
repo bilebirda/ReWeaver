@@ -324,7 +324,7 @@ var data = {
 	3133:load("res://items/tools/special/MagicMirror.tres"),
 	3134:load("res://items/material/Bone.tres"),
 	3135:load("res://items/material/bonemeal/bonemeal.tres"),
-	3136:load("res://items/food/MagicDinner.tres"),
+	3136:load("res://items/food/soupMagic.tres"),
 	
 	3137:load("res://items/trinket/mobility/feather/jumpFeather.tres"),
 	3138:load("res://items/trinket/mobility/BubbleWand.tres"),

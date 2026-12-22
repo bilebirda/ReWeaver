@@ -1,0 +1,94 @@
+[gd_scene format=3 uid="uid://bx4uycolqccr2"]
+
+[ext_resource type="Texture2D" uid="uid://cc4uix2vo03t4" path="res://items/weapons/staffs/firebolt/ringDeath.png" id="1_vxaj7"]
+[ext_resource type="Texture2D" uid="uid://dy7apwf3m6kgu" path="res://items/weapons/staffs/firebolt/ringShadowDeath.png" id="1_xgfvq"]
+[ext_resource type="Script" uid="uid://cnk4vwvtlpl4a" path="res://items/weapons/staffs/firebolt/death.gd" id="2_xgfvq"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_d6m5r"]
+atlas = ExtResource("1_xgfvq")
+region = Rect2(0, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_jbmlq"]
+atlas = ExtResource("1_xgfvq")
+region = Rect2(16, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_6hv2g"]
+atlas = ExtResource("1_xgfvq")
+region = Rect2(32, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_8gq68"]
+atlas = ExtResource("1_xgfvq")
+region = Rect2(48, 0, 16, 16)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_mti6b"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_d6m5r")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_jbmlq")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_6hv2g")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_8gq68")
+}],
+"loop": 0,
+"name": &"default",
+"speed": 20.0
+}]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_vxaj7"]
+atlas = ExtResource("1_vxaj7")
+region = Rect2(0, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_xgfvq"]
+atlas = ExtResource("1_vxaj7")
+region = Rect2(16, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_s36pc"]
+atlas = ExtResource("1_vxaj7")
+region = Rect2(32, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ogyhn"]
+atlas = ExtResource("1_vxaj7")
+region = Rect2(48, 0, 16, 16)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_4kxuq"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_vxaj7")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_xgfvq")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_s36pc")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ogyhn")
+}],
+"loop": 0,
+"name": &"default",
+"speed": 20.0
+}]
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" unique_id=726131949]
+z_index = 2
+texture_filter = 6
+scale = Vector2(1.3, 1.3)
+sprite_frames = SubResource("SpriteFrames_mti6b")
+autoplay = "default"
+script = ExtResource("2_xgfvq")
+
+[node name="Death" type="AnimatedSprite2D" parent="." unique_id=333329439]
+z_index = 3
+texture_filter = 1
+scale = Vector2(0.7, 0.7)
+sprite_frames = SubResource("SpriteFrames_4kxuq")
+autoplay = "default"
+
+[connection signal="animation_finished" from="." to="." method="_on_animation_finished"]

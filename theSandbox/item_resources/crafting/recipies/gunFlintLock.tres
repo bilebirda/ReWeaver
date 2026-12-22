@@ -26,5 +26,5 @@ script = ExtResource("2_0av6g")
 itemToCraft = 3093
 ingredients = Array[ExtResource("1_8hnt2")]([SubResource("Resource_sdogw"), SubResource("Resource_ae762"), SubResource("Resource_u17p4")])
 station = 94
-recipieType = 3
+recipieType = 2
 metadata/_custom_type_script = "uid://dysud8qtkgqvl"

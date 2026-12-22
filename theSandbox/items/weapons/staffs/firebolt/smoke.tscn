@@ -1,0 +1,72 @@
+[gd_scene format=3 uid="uid://lgoa12ofbxyr"]
+
+[ext_resource type="Texture2D" uid="uid://diltp1v7fjg34" path="res://items/weapons/staffs/firebolt/smoke.png" id="1_mv585"]
+[ext_resource type="Script" uid="uid://cohhacjvruih7" path="res://items/weapons/staffs/firebolt/smoke.gd" id="2_lgjfe"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_cp7ne"]
+atlas = ExtResource("1_mv585")
+region = Rect2(0, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_mhaoo"]
+atlas = ExtResource("1_mv585")
+region = Rect2(16, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_yxwgp"]
+atlas = ExtResource("1_mv585")
+region = Rect2(32, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_81rwy"]
+atlas = ExtResource("1_mv585")
+region = Rect2(48, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_dj5lu"]
+atlas = ExtResource("1_mv585")
+region = Rect2(64, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_afkei"]
+atlas = ExtResource("1_mv585")
+region = Rect2(80, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_x6gvw"]
+atlas = ExtResource("1_mv585")
+region = Rect2(96, 0, 16, 16)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_b3r6r"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_cp7ne")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_mhaoo")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_yxwgp")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_81rwy")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_dj5lu")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_afkei")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_x6gvw")
+}],
+"loop": 0,
+"name": &"default",
+"speed": 11.0
+}]
+
+[node name="Smoke" type="AnimatedSprite2D" unique_id=473638842]
+modulate = Color(1, 1, 1, 0.39215687)
+sprite_frames = SubResource("SpriteFrames_b3r6r")
+autoplay = "default"
+frame = 6
+frame_progress = 1.0
+offset = Vector2(0, -7)
+script = ExtResource("2_lgjfe")
+
+[connection signal="animation_finished" from="." to="." method="_on_animation_finished"]

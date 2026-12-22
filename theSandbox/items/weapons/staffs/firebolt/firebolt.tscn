@@ -1,9 +1,10 @@
 [gd_scene format=3 uid="uid://m57wxpnd0f8b"]
 
 [ext_resource type="Script" uid="uid://boposxpy28lft" path="res://items/weapons/staffs/firebolt/firebolt.gd" id="1_8rxlo"]
-[ext_resource type="Texture2D" uid="uid://mf6pwpiprm5c" path="res://items/material/string.png" id="2_btghn"]
 [ext_resource type="PackedScene" uid="uid://8jw6pruiu3cf" path="res://object_scenes/entity/components/hurtbox.tscn" id="3_sorgb"]
+[ext_resource type="Texture2D" uid="uid://dgwmatj4fuyxj" path="res://items/weapons/staffs/firebolt/ringShadow.png" id="3_wk682"]
 [ext_resource type="Script" uid="uid://b5p0tarxqtoru" path="res://object_scenes/specialResource/statusEffects/StatusInflictor.gd" id="4_jq1tr"]
+[ext_resource type="Texture2D" uid="uid://d0vg2tnu561rx" path="res://items/weapons/staffs/firebolt/ring.png" id="5_wk682"]
 
 [sub_resource type="Resource" id="Resource_cuptp"]
 script = ExtResource("4_jq1tr")
@@ -14,21 +15,22 @@ chance = 25
 [sub_resource type="CircleShape2D" id="CircleShape2D_lllcj"]
 radius = 4.0
 
-[sub_resource type="Curve" id="Curve_8vky7"]
-_limits = [0.0, 0.5, 0.0, 1.0]
-_data = [Vector2(0, 0.0139728), 0.0, 1.52611, 0, 0, Vector2(0.0661765, 0.337991), 1.00151, 1.00151, 0, 0, Vector2(1, 0), -0.995804, 0.0, 0, 0]
-point_count = 3
-
-[sub_resource type="Gradient" id="Gradient_drrhp"]
-offsets = PackedFloat32Array(0, 0.135246, 0.684426, 1)
-colors = PackedColorArray(1, 0.698039, 0, 1, 1, 0.52549, 0, 1, 1, 0.15757, 0, 1, 0.14902, 0.113725, 0, 1)
-
 [sub_resource type="CircleShape2D" id="CircleShape2D_0p653"]
 radius = 1.0
 
 [node name="firebolt" type="CharacterBody2D" unique_id=985952160]
 collision_layer = 128
 script = ExtResource("1_8rxlo")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=762760158]
+z_index = 3
+texture = ExtResource("5_wk682")
+
+[node name="Sprite2D2" type="Sprite2D" parent="." unique_id=1309669827]
+z_index = 2
+texture_filter = 6
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("3_wk682")
 
 [node name="Hurtbox" parent="." unique_id=339386150 instance=ExtResource("3_sorgb")]
 enemyBox = false
@@ -40,23 +42,11 @@ damageType = 2
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Hurtbox" unique_id=2033849230]
 shape = SubResource("CircleShape2D_lllcj")
 
-[node name="CPUParticles2D" type="CPUParticles2D" parent="." unique_id=129110674]
-amount = 16
-texture = ExtResource("2_btghn")
-lifetime = 0.2
-spread = 180.0
-gravity = Vector2(0, 0)
-initial_velocity_max = 2.55
-angular_velocity_min = -720.0
-angular_velocity_max = 720.0
-orbit_velocity_min = -0.2
-orbit_velocity_max = 0.2
-scale_amount_curve = SubResource("Curve_8vky7")
-color_ramp = SubResource("Gradient_drrhp")
-
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1327427937]
 shape = SubResource("CircleShape2D_0p653")
 
 [node name="RayCast2D" type="RayCast2D" parent="." unique_id=164555478]
 target_position = Vector2(0, 1)
 hit_from_inside = true
+
+[connection signal="hitsomething" from="Hurtbox" to="." method="_on_hurtbox_hitsomething"]

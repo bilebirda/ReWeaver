@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dwudb2nqlk404"
-path="res://.godot/imported/em.png-95872b5774b8b21dbdb36caa272aac8c.ctex"
+uid="uid://diltp1v7fjg34"
+path="res://.godot/imported/smoke.png-def4accd7c7dbebd85d1906229630392.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://items/weapons/staffs/firebolt/em.png"
-dest_files=["res://.godot/imported/em.png-95872b5774b8b21dbdb36caa272aac8c.ctex"]
+source_file="res://items/weapons/staffs/firebolt/smoke.png"
+dest_files=["res://.godot/imported/smoke.png-def4accd7c7dbebd85d1906229630392.ctex"]
 
 [params]
 

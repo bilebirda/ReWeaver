@@ -670,6 +670,10 @@ func takeBigSreenShot(planet:Planet):
 				lightColor.b = 1.0
 			
 			bigimage.set_pixel(x,y, baseColor * lightColor)
+			
+			# porting the rest of shader code -B
+			#var line_scale = hint_range(0, 20) = 10
+			#var size : Vector2 = 1 * line_scale;
 	
 	# export screenshot code
 	# mayb require custom path for macOS and linux

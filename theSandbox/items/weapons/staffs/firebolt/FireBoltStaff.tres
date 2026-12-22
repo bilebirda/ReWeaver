@@ -1,7 +1,7 @@
-[gd_resource type="Resource" script_class="ItemStaff" load_steps=5 format=3 uid="uid://c5hsexhp1fp3j"]
+[gd_resource type="Resource" script_class="ItemStaff" format=3 uid="uid://c5hsexhp1fp3j"]
 
-[ext_resource type="Texture2D" uid="uid://dwudb2nqlk404" path="res://items/weapons/staffs/freezeball/em.png" id="1_sfe4q"]
-[ext_resource type="Script" path="res://item_resources/item_classes/ItemStaff.gd" id="2_geubm"]
+[ext_resource type="Texture2D" uid="uid://bx2v5dfmqtam2" path="res://items/weapons/staffs/firebolt/fireboltStaffEm.png" id="1_chcda"]
+[ext_resource type="Script" uid="uid://bomb3x21pnfey" path="res://item_resources/item_classes/ItemStaff.gd" id="2_geubm"]
 [ext_resource type="PackedScene" uid="uid://m57wxpnd0f8b" path="res://items/weapons/staffs/firebolt/firebolt.tscn" id="3_cpc3s"]
 [ext_resource type="Texture2D" uid="uid://bmdtpo28adxw0" path="res://items/weapons/staffs/firebolt/fireboltStaff.png" id="4_lw735"]
 
@@ -9,15 +9,15 @@
 script = ExtResource("2_geubm")
 summoningObject = ExtResource("3_cpc3s")
 delay = 0.5
-ejectPower = 430
-emissiveTex = ExtResource("1_sfe4q")
+ejectPower = 400
+emissiveTex = ExtResource("1_chcda")
 manaCost = 20
-itemName = "Fireball Staff"
-subtext = ""
+useStaffOffset = false
+summonSound = "items/magic/firebolt0"
+itemName = "Flame Wand"
 desc = "damage: 14
-shoots a bouncy fireball
-25% chance to burn"
+cost: 20 mana
+summons bouncy fire rings
+that inflict burning"
 texture = ExtResource("4_lw735")
 maxStackSize = 1
-clickToUse = false
-infiniteReach = false
