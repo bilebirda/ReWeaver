@@ -1100,6 +1100,7 @@ bus = &"MUSIC"
 
 [node name="Music1" type="AudioStreamPlayer" parent="." unique_id=1216551094]
 stream = ExtResource("24_wks6p")
+volume_db = -10.0
 bus = &"MUSIC"
 
 [node name="joiningLobby" type="Node2D" parent="." unique_id=2047754633]
@@ -1150,3 +1151,5 @@ buttonText = "OK"
 [connection signal="button_down" from="joinLobbyScreen/joinFromID" to="joinLobbyScreen" method="_on_join_from_id_pressed"]
 [connection signal="button_down" from="joinLobbyScreen/reloadButton" to="joinLobbyScreen" method="_on_reload_button_pressed"]
 [connection signal="button_down" from="joinLobbyScreen/back" to="." method="_on_back_pressed"]
+[connection signal="finished" from="Music0" to="." method="_on_music_finished"]
+[connection signal="finished" from="Music1" to="." method="_on_music_finished"]

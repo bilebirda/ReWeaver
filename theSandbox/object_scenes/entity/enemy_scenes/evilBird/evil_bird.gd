@@ -38,6 +38,9 @@ func chase(delta):
 	#	delayTickY -= 1
 	#	targetY *= -1
 	
+	if $axis/floorScanner.is_colliding():
+		targetY -= 10
+	
 	if delayTickX <= 0:
 		if $axis/wallscanner.is_colliding():
 			delayTickX = 30

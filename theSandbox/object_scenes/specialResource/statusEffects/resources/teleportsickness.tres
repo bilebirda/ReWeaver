@@ -8,3 +8,4 @@ script = ExtResource("1_w6idi")
 displayName = "Dizzy"
 icon = ExtResource("1_1icvb")
 description = "you cannot teleport !"
+type = 1

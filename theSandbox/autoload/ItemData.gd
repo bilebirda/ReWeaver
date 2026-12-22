@@ -457,6 +457,12 @@ var data = {
 	3243:load("res://items/food/plate.tres"),
 	3244:load("res://items/food/jelly.tres"),
 	#3245:load(),
+	#3246:load(),
+	#3247:load(),
+	#3248:load(),
+	#3249:load(),
+	
+	3260:load("res://items/weapons/staffs/buglighter/buglighter.tres"),
 	
 	# chairs 6000 - 6049
 	6000:load("res://items/blocks/furniture/chairs/WoodenChair.tres"),

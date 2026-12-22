@@ -10,6 +10,7 @@ damage = 1
 fireRate = 3500.0
 fireSpread = 0.1
 shotCount = 5
+chanceToSaveAmmo = 0.2
 shootSound = "shotgun"
 reloadSound = "gunReload"
 itemName = "Shotgun"

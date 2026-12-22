@@ -1,0 +1,45 @@
+[gd_scene format=3 uid="uid://twf766vs070c"]
+
+[ext_resource type="Texture2D" uid="uid://w8cty0g7lajk" path="res://items/weapons/staffs/buglighter/buglightDeath.png" id="1_tsmtf"]
+[ext_resource type="Script" uid="uid://di1ap4kgt0rfx" path="res://items/weapons/staffs/buglighter/death_part.gd" id="2_uxcj2"]
+[ext_resource type="Texture2D" uid="uid://4ny8cvytbbn3" path="res://items/weapons/staffs/buglighter/buglightDeath2.png" id="3_dvr6m"]
+[ext_resource type="Texture2D" uid="uid://6wtv3ihol4g8" path="res://items/weapons/staffs/buglighter/buglight.png" id="3_tsmtf"]
+
+[sub_resource type="Curve" id="Curve_mti6b"]
+_data = [Vector2(0, 0), 0.0, 0.0, 0, 0, Vector2(0.37288135, 0.8495575), 0.0, 0.0, 0, 0, Vector2(0.9533899, 1), 0.0, 0.0, 0, 0, Vector2(1, 0), 0.0, 0.0, 0, 0]
+point_count = 4
+
+[sub_resource type="Gradient" id="Gradient_31240"]
+offsets = PackedFloat32Array(0, 0.4, 1)
+colors = PackedColorArray(0.54509807, 0.81960785, 0, 0.5882353, 0.54509807, 0.81960785, 0, 1, 0.54509807, 0.81960785, 0, 0)
+metadata/_snap_enabled = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_mm1bc"]
+atlas = ExtResource("3_tsmtf")
+region = Rect2(0, 8, 8, 8)
+
+[node name="CPUParticles2D" type="CPUParticles2D" unique_id=1874402183]
+z_index = 3
+texture_filter = 6
+amount = 10
+texture = ExtResource("1_tsmtf")
+speed_scale = 3.0
+explosiveness = 0.8
+direction = Vector2(0, 0)
+spread = 180.0
+gravity = Vector2(0, 0)
+initial_velocity_min = 5.0
+initial_velocity_max = 10.0
+orbit_velocity_min = 1.0
+orbit_velocity_max = 1.0
+angle_min = -180.0
+angle_max = 180.0
+scale_amount_curve = SubResource("Curve_mti6b")
+color_ramp = SubResource("Gradient_31240")
+script = ExtResource("2_uxcj2")
+
+[node name="Sprite2D2" type="Sprite2D" parent="." unique_id=971690295]
+texture = ExtResource("3_dvr6m")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1895673417]
+texture = SubResource("AtlasTexture_mm1bc")

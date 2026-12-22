@@ -5,13 +5,13 @@
 
 [sub_resource type="Resource" id="Resource_j3lby"]
 script = ExtResource("1_jtmbl")
-ingredient = 76
+ingredient = 3004
 amount = 3
 
 [sub_resource type="Resource" id="Resource_7omi6"]
 script = ExtResource("1_jtmbl")
 ingredient = 81
-amount = 20
+amount = 15
 
 [resource]
 script = ExtResource("1_u47w3")

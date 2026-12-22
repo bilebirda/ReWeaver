@@ -23,7 +23,7 @@ func onUsing(delta):
 		if PlayerData.useMana(cost):
 			summonObject()
 		else:
-			SoundManager.playSound("items/staffOutofMana",global_position,1.0)
+			SoundManager.playSound(itemData.manaSound,global_position,itemData.manaVolume,itemData.manaPitch)
 	
 func onNotUsing(delta):
 	time += delta
@@ -43,7 +43,11 @@ func summonObject():
 	if itemData.ejectPower != 0:
 		var dir = getDirectionTowardsMouse()
 		ins.velocity = itemData.ejectPower * dir
+	if itemData.addPlayerSpeed:
+		ins.velocity += GlobalRef.player.velocity
 	
 	getWorld().add_child(ins)
-	ins.global_position = global_position + Vector2(0,-8).rotated(GlobalRef.camera.rotation)
-	SoundManager.playSound("items/staffUse",global_position,1.0,0.1)
+	if itemData.useStaffOffset:
+		ins.global_position = global_position + Vector2(0,-8).rotated(GlobalRef.camera.rotation)
+	else: ins.global_position = GlobalRef.player.global_position
+	SoundManager.playSound(itemData.summonSound,global_position,itemData.summonVolume,itemData.summonPitch)

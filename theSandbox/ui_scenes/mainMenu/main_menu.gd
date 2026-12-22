@@ -25,7 +25,7 @@ var renameWorldContainer:String = "save1"
 
 var worldTypeSet :int = 0
 
-var randMusDel:int= 500+randi_range(200,700)
+var randMusDel :int = 50+randi_range(50,200)
 
 
 @onready var mouseIcon = get_node_or_null("MouseIcon")
@@ -35,7 +35,7 @@ func _ready():
 	Input.set_mouse_mode(Input.MOUSE_MODE_VISIBLE if useNativeCursor else Input.MOUSE_MODE_HIDDEN)
 	if mouseIcon != null:
 		mouseIcon.visible = !useNativeCursor
-	$mainButtons/versionLabel.text = "v1." + str( GlobalRef.version )
+	$mainButtons/versionLabel.text = "v1." + str( GlobalRef.version ) + "/rew"
 	SoundManager.deleteMusicNode()
 	SoundManager.randomMusicTick = 170
 	
@@ -56,6 +56,11 @@ func _ready():
 			enterState(5)
 	call_deferred("_focus_first_visible_button")
 
+func _on_music_finished():#cool that godot has signals isnt it
+	waitUntilMusic=0
+	randMusDel = 50+randi_range(50,200)
+	#print("mus restart")
+
 func _process(delta):
 	$bg/backgroundLayer.scroll(Vector2(0.1 * delta * 60.0,0))
 	if mouseIcon != null and mouseIcon.visible:
@@ -66,8 +71,7 @@ func _process(delta):
 			$Music0.play()
 		else:
 			$Music1.play()
-
-		
+	
 	if Input.is_action_pressed("pause"):
 		holdToClearSave += 1
 		if holdToClearSave > 600:

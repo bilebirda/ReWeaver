@@ -1,0 +1,26 @@
+[gd_resource type="Resource" script_class="ItemStaff" format=3 uid="uid://lir1luap4hu8"]
+
+[ext_resource type="Texture2D" uid="uid://d3y5vbbcsosie" path="res://items/weapons/staffs/buglighter/buglighterEm.png" id="1_470px"]
+[ext_resource type="Script" uid="uid://bomb3x21pnfey" path="res://item_resources/item_classes/ItemStaff.gd" id="1_mxgey"]
+[ext_resource type="PackedScene" uid="uid://c03x0h6it6itd" path="res://items/weapons/staffs/buglighter/buglight.tscn" id="3_ombsn"]
+[ext_resource type="Texture2D" uid="uid://cs17s002ql0pk" path="res://items/weapons/staffs/buglighter/buglighter.png" id="4_43tdn"]
+
+[resource]
+script = ExtResource("1_mxgey")
+summoningObject = ExtResource("3_ombsn")
+delay = 0.6
+ejectPower = 50
+emissiveTex = ExtResource("1_470px")
+manaCost = 15
+useStaffOffset = false
+addPlayerSpeed = true
+summonSound = "items/magic/buglighter0"
+itemName = "Buglighter"
+desc = "damage: 9
+cost: 15 mana
+summons lightbugs that can
+pierce up to 1 target
+\"Night's lights\""
+texture = ExtResource("4_43tdn")
+maxStackSize = 1
+metadata/_custom_type_script = "uid://bomb3x21pnfey"

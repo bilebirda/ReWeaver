@@ -1,11 +1,11 @@
 extends Resource
 class_name CraftingRecipe
 
-@export var itemToCraft :int = 2 # which item we making?
-@export var amountToCraft :int = 1 # how many to craft?
+@export var itemToCraft :int = 2 ## Which item we making?
+@export var amountToCraft :int = 1 ## How many to craft?
 
-# ingredient list required before the recipe can be used
-@export var ingredients :Array[CraftingIngredient] = []
+
+@export var ingredients :Array[CraftingIngredient] = []## Ingredient list required before the recipe can be used
 
 @export var requiresStation :bool = true
 
