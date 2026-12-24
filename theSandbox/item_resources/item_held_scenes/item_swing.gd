@@ -7,7 +7,6 @@ var rotSpeed = 1.0
 var swingOut = false
 
 func onEquip():
-	
 	Stats.updatedStats.connect( getData )
 	getData()
 	visible = false
@@ -15,7 +14,7 @@ func onEquip():
 func onFirstUse():
 	if swingOut:
 		return
-	rotOrigin.rotation_degrees = -60.0
+	rotOrigin.rotation_degrees = -80.0
 	visible = true
 	swingOut = true
 	mm()
@@ -28,9 +27,9 @@ func onUsing(delta):
 		$holder/Hurtbox/CollisionShape2D.call_deferred("set_disabled",false)
 	
 	rotOrigin.rotation_degrees += rotSpeed * delta * 60.0
-	if rotOrigin.rotation_degrees > 50:
+	if rotOrigin.rotation_degrees > 80:
 		if !clickUsage:
-			rotOrigin.rotation_degrees = -60.0
+			rotOrigin.rotation_degrees = -80.0
 			mm()
 		else:
 			swingOut = false
@@ -39,7 +38,7 @@ func onUsing(delta):
 func onNotUsing(delta):
 	if swingOut:
 		rotOrigin.rotation_degrees += rotSpeed * delta * 60.0
-		if rotOrigin.rotation_degrees > 50:
+		if rotOrigin.rotation_degrees > 80:
 			swingOut = false
 			turnOff()
 	else:
@@ -60,6 +59,7 @@ func getData():
 	var empty :Array[StatusInflictor] = []
 	$holder/Hurtbox.statusInflictors = empty
 	$holder/Hurtbox.statusInflictors += itemData.statusInflictors
+	$holder/sprite.texture = itemData.texture
 	
 	if Stats.specialProperties.has("firecharm"):
 		var status = StatusInflictor.new()

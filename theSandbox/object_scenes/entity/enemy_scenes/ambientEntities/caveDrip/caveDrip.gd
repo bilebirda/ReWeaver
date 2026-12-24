@@ -27,9 +27,7 @@ func fall(delta):
 		state = 2
 
 func landed(delta):
-	var r = str( (randi()%2) + 1 )
-	SoundManager.playSound("blocks/caveDrip" + r,global_position,1.0,0.1)
-	
+	SoundManager.playVariatedSound("blocks/caveDrip",global_position,2,1.0,0.1)
 	queue_free()
 
 func isOnFloor():

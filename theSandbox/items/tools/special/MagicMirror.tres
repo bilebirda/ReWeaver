@@ -28,7 +28,7 @@ frame_5/duration = 1.0
 script = ExtResource("1_psuht")
 itemName = "Familiar Locket"
 desc = "teleports you to spawn
-\"reminds you of home\""
+\"Reminds of home\""
 texture = SubResource("AnimatedTexture_j3pel")
 maxStackSize = 1
 clickToUse = true

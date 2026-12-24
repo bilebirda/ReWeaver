@@ -34,9 +34,8 @@ func _process(delta):
 		var ff = (depth - 20.5) / 100.0
 		ff = clamp(ff, 0.0, 1)
 		
-		
 		if GlobalRef.isNight() && GlobalRef.isFireflyNight && GlobalRef.globalTick % 45 == 0: 
-			playAmbient("ambient/fireflies"+str(randi()%8+1),0.03)
+			playAmbient("ambient/fireflies"+str(randi()%8+1),0.03,"SURFACEAMB")
 		
 		var wet = (depth - 20.5) / 100.0
 		wet = clamp(wet,0.0,0.2)
@@ -45,7 +44,6 @@ func _process(delta):
 		var effect = AudioServer.get_bus_effect(1,1) # gets reverb
 		effect.wet = wet
 		var effect2 = AudioServer.get_bus_effect(1,2) 
-		
 		
 		var musicCount = 8
 		if musicNode == null:

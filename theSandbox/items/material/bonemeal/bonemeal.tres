@@ -7,7 +7,7 @@
 script = ExtResource("1_aq3ls")
 strength = 4500
 itemName = "Fertilizer"
-desc = "Ages any block half a day"
+desc = "ages any block half a day
+\"Do not sniff\""
 texture = ExtResource("2_iow4k")
-maxStackSize = 99
 clickToUse = true

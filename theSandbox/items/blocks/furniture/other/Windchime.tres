@@ -8,4 +8,6 @@ script = ExtResource("1_4ugwf")
 blockID = 127
 size = Vector2i(1, 2)
 itemName = "Windchimes"
+desc = "\"It's almost like the wind 
+chimes!\""
 texture = ExtResource("2_acx20")

@@ -1120,9 +1120,10 @@ func flipPlayer(dir):
 	$itemWorldRotation.scale.x = dir
 
 func playerRotation():
+	if movementState == 1 or movementState == 3 or noClip or Input.is_action_pressed("mouse_left"):
+		return
 	var dir = int(Input.is_action_pressed("move_right")) - int(Input.is_action_pressed("move_left"))
-	if !noClip and !Input.is_action_pressed("mouse_left"): 
-		$PlayerLayers.rotation += movementAngle*dir
+	$PlayerLayers.rotation += movementAngle*dir
 
 func playerAnimation(dir,newVel,delta):
 	#improve this later

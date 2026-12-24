@@ -6,6 +6,6 @@
 [resource]
 script = ExtResource("1_18ftx")
 itemName = "Glowing Orb"
-desc = "it radiates magical energy"
+desc = "\"Radiates magical energy\""
 texture = ExtResource("2_tdtv1")
 maxStackSize = 99

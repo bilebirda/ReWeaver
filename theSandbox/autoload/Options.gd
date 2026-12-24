@@ -10,7 +10,8 @@ var defaultOptions :Dictionary= {
 	"maxfps":60,
 	"vsync":1,
 	"autoJump":true,
-	"blood":true
+	"blood":true,
+	"clockSound":true
 }
 
 var options :Dictionary = {}

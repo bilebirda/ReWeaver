@@ -20,5 +20,5 @@ blockID = 117
 size = Vector2i(2, 2)
 grounded = true
 itemName = "Campfire"
-desc = "fire for camping"
+desc = "\"Fire for camping\""
 texture = SubResource("AnimatedTexture_dlna0")

@@ -9,4 +9,5 @@ blockID = 122
 size = Vector2i(2, 1)
 grounded = true
 itemName = "Table"
+desc = "\"Mercy on the table\""
 texture = ExtResource("2_hyomj")

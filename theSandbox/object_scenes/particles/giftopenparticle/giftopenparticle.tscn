@@ -18,9 +18,7 @@ _data = [Vector2(0, 1), 0.0, 0.0, 0, 0, Vector2(1, 1), 0.0, 0.0, 0, 0]
 point_count = 2
 
 [node name="giftopen" type="CPUParticles2D" unique_id=706096589]
-emitting = false
 amount = 16
-one_shot = true
 explosiveness = 0.76
 emission_shape = 1
 emission_sphere_radius = 6.35

@@ -7,4 +7,5 @@
 script = ExtResource("1_oarr1")
 blockID = 14
 itemName = "Sand"
+desc = "\"Sounds like beach\""
 texture = ExtResource("2_a5xbg")

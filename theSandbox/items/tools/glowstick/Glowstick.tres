@@ -9,5 +9,6 @@ script = ExtResource("1_chyqr")
 speed = 200
 sceneToLoad = ExtResource("1_ywpv1")
 itemName = "Glowstick"
-desc = "glows when thrown"
+desc = "glows when thrown
+\"Tastes like chemistry\""
 texture = ExtResource("3_1psr1")

@@ -9,5 +9,6 @@ blockID = 46
 size = Vector2i(1, 2)
 grounded = true
 itemName = "Grill"
-desc = "used to cook food"
+desc = "used to cook food
+\"Greasy\""
 texture = ExtResource("2_rgu2c")

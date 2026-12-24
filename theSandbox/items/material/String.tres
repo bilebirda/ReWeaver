@@ -6,4 +6,5 @@
 [resource]
 script = ExtResource("1_mkh8e")
 itemName = "String"
+desc = "\"As hard as steel\""
 texture = ExtResource("2_l6ncy")

@@ -179,6 +179,8 @@ func saveGameToFile():
 	gameData["claimedPraffinBossPrize"] = GlobalRef.claimedPraffinBossPrize
 	gameData["claimedWormBossPrize"] = GlobalRef.claimedWormBossPrize
 	gameData["claimedFinalBossPrize"] = GlobalRef.claimedFinalBossPrize
+	gameData["claimedCompass"] = GlobalRef.claimedCompass
+	gameData["claimedClock"] = GlobalRef.claimedClock
 	
 	gameData["money"] = PlayerData.money
 	gameData["shopItems"] = Saving.shopItems
@@ -255,10 +257,24 @@ func loadSaveFromFile():
 		GlobalRef.claimedPraffinBossPrize = gameData["claimedPraffinBossPrize"]
 		GlobalRef.claimedWormBossPrize = gameData["claimedWormBossPrize"]
 		GlobalRef.claimedFinalBossPrize = gameData["claimedFinalBossPrize"]
+		
 	else:
 		GlobalRef.claimedPraffinBossPrize = false
 		GlobalRef.claimedWormBossPrize = false
 		GlobalRef.claimedFinalBossPrize = false
+		
+	if gameData.has("claimedCompass"):
+		GlobalRef.claimedCompass = gameData["claimedCompass"]
+		GlobalRef.claimedClock = gameData["claimedClock"]
+	else:
+		GlobalRef.claimedCompass = false
+		GlobalRef.claimedClock = false
+	
+	if gameData.has("isFireflyNight"):
+		GlobalRef.isFireflyNight = gameData["isFireflyNight"]
+	else:
+		GlobalRef.isFireflyNight = true
+	
 	
 	if gameData.has("shopItems"):
 		Saving.shopItems = gameData["shopItems"]

@@ -7,4 +7,5 @@
 script = ExtResource("1_4kbie")
 blockID = 28
 itemName = "Gravel"
+desc = "\"Tastes like worms\""
 texture = ExtResource("2_5g82v")

@@ -8,5 +8,6 @@ script = ExtResource("1_qsj2j")
 blockID = 79
 multiTileId = 20
 itemName = "Ladder Pack"
-desc = "Creates a stack of ladders"
+desc = "creates a stack of ladders
+\"Ladder? I hardly know 'er!\""
 texture = ExtResource("2_dil5f")

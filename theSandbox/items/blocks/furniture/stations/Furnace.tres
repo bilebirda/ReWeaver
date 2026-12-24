@@ -9,5 +9,6 @@ blockID = 16
 size = Vector2i(2, 3)
 grounded = true
 itemName = "Furnace"
-desc = "used for smelting"
+desc = "used for smelting
+\"Hot piece of work!\""
 texture = ExtResource("2_6ysdf")

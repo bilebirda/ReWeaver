@@ -1,32 +1,25 @@
-[gd_resource type="Resource" script_class="ItemDamage" load_steps=6 format=3 uid="uid://bpfh0m0gtacu3"]
+[gd_resource type="Resource" script_class="ItemDamage" format=3 uid="uid://bpfh0m0gtacu3"]
 
-[ext_resource type="Script" path="res://item_resources/item_classes/ItemDamage.gd" id="1_bivkd"]
-[ext_resource type="Script" path="res://object_scenes/specialResource/statusEffects/StatusInflictor.gd" id="2_y5sws"]
+[ext_resource type="Script" uid="uid://fs5nx4bc3vdm" path="res://item_resources/item_classes/ItemDamage.gd" id="1_bivkd"]
+[ext_resource type="Script" uid="uid://b5p0tarxqtoru" path="res://object_scenes/specialResource/statusEffects/StatusInflictor.gd" id="2_y5sws"]
 [ext_resource type="Texture2D" uid="uid://buxk88ykv06hm" path="res://items/tools/sunflower/sunflowerSword.png" id="3_its67"]
 
 [sub_resource type="Resource" id="Resource_3ju1x"]
 script = ExtResource("2_y5sws")
 effectName = "burning"
 seconds = 4.0
-chance = 100
 
 [sub_resource type="Resource" id="Resource_hhhq8"]
 script = ExtResource("2_y5sws")
 effectName = "glowing"
-seconds = 2.0
-chance = 100
 
 [resource]
 script = ExtResource("1_bivkd")
 damage = 10
 animSpeed = 7.0
-knockbackMult = 1.0
-weaponScale = 1.0
 statusInflictors = Array[ExtResource("2_y5sws")]([SubResource("Resource_3ju1x"), SubResource("Resource_hhhq8")])
 itemName = "Sunflower Sword"
-subtext = ""
-desc = "inflicts burning on hit"
+desc = "inflicts burning on hit
+\"Smells like oil\""
 texture = ExtResource("3_its67")
 maxStackSize = 1
-clickToUse = false
-infiniteReach = false

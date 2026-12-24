@@ -9,6 +9,7 @@ blockID = 162
 size = Vector2i(2, 2)
 needsWalls = true
 itemName = "Item Frame"
-desc = "Interact with an item
-to place it inside."
+desc = "right click with an item
+to place it inside
+\"A chest, but worse\""
 texture = ExtResource("2_crvov")

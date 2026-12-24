@@ -262,7 +262,7 @@ func onRightClick():
 				ballsasscockdick = " pm."
 			elif hour == 0:
 				hour = 12
-			
+			SoundManager.playVariatedSound("blocks/clock",global_position,5,1.0)
 			if minute < 10:
 				GlobalRef.sendChat("The time is " + str(hour) + ":0" + str(minute)+ballsasscockdick)
 			else:

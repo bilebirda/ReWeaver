@@ -7,4 +7,5 @@
 script = ExtResource("1_wqjtw")
 blockID = 125
 itemName = "Lantern"
+desc = "\"Like a torch, but expencive\""
 texture = ExtResource("2_deyxc")

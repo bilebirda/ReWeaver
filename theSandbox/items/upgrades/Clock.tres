@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="ItemPermanentUpgrade" format=3 uid="uid://ckm7xouy8fgxl"]
+
+[ext_resource type="Script" uid="uid://bir6rp4pitvbd" path="res://item_resources/item_classes/ItemPermanentUpgrade.gd" id="1_j6rpm"]
+[ext_resource type="Texture2D" uid="uid://b37ctj3i1ewlh" path="res://items/upgrades/clock.png" id="2_pofhm"]
+
+[resource]
+script = ExtResource("1_j6rpm")
+upgradeToBestow = 4
+itemName = "Clock"
+desc = "allows to see current time
+right click to use
+\"Peculiar!\""
+texture = ExtResource("2_pofhm")
+maxStackSize = 1
+infiniteReach = true
+metadata/_custom_type_script = "uid://bir6rp4pitvbd"

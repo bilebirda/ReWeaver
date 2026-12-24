@@ -7,4 +7,6 @@
 script = ExtResource("1_hs2d3")
 blockID = 118
 itemName = "Mossy Stone"
+desc = "\"Smells half as yummy. Did not 
+taste\""
 texture = ExtResource("2_otyfd")

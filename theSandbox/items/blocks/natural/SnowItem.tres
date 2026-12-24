@@ -7,4 +7,5 @@
 script = ExtResource("1_6crek")
 blockID = 85
 itemName = "Snow"
+desc = "\"Water.\""
 texture = ExtResource("2_na5u2")

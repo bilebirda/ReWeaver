@@ -1,15 +1,12 @@
-[gd_resource type="Resource" script_class="ItemBlock" load_steps=3 format=3 uid="uid://ddlnw8kqx6r23"]
+[gd_resource type="Resource" script_class="ItemBlock" format=3 uid="uid://ddlnw8kqx6r23"]
 
-[ext_resource type="Script" path="res://item_resources/item_classes/ItemBlock.gd" id="1_w8she"]
+[ext_resource type="Script" uid="uid://dmkmw2v0hhw6i" path="res://item_resources/item_classes/ItemBlock.gd" id="1_w8she"]
 [ext_resource type="Texture2D" uid="uid://b1arb8jes52u0" path="res://items/blocks/furniture/trapdoors/woodtrapdoorItem.png" id="2_b525k"]
 
 [resource]
 script = ExtResource("1_w8she")
 blockID = 47
 itemName = "Trapdoor"
-subtext = ""
-desc = ""
+desc = "\"Smells just like a door\""
 texture = ExtResource("2_b525k")
 maxStackSize = 99
-clickToUse = false
-infiniteReach = false

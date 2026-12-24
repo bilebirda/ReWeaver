@@ -7,6 +7,7 @@
 script = ExtResource("1_5xu3m")
 blockID = 36
 itemName = "Soil"
-desc = "Used for farming, 
-must be by water"
+desc = "used for farming, 
+must be by water
+\"Looks wet\""
 texture = ExtResource("2_jl1ha")

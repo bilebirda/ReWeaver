@@ -7,4 +7,6 @@
 script = ExtResource("1_olv4r")
 blockID = 22
 itemName = "Wooden Door"
+desc = "\"Handy for serving bad 
+jokes\""
 texture = ExtResource("2_5jch3")

@@ -6,4 +6,5 @@
 [resource]
 script = ExtResource("1_dw2um")
 itemName = "Copper Ore"
+desc = "\"Looks like malachite\""
 texture = ExtResource("2_su6nr")

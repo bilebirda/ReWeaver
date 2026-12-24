@@ -8,5 +8,6 @@ script = ExtResource("1_iueb8")
 blockID = 121
 multiTileRange = 8
 itemName = "Book"
-desc = "Can be placed"
+desc = "can be placed
+\"Knowledge\""
 texture = ExtResource("2_k7o8u")

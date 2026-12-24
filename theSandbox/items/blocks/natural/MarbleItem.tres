@@ -7,4 +7,5 @@
 script = ExtResource("1_kmhoc")
 blockID = 114
 itemName = "Marble"
+desc = "\"Smells ancient\""
 texture = ExtResource("2_vg17o")

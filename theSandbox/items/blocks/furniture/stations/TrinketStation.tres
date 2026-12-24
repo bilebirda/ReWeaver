@@ -9,6 +9,7 @@ blockID = 129
 size = Vector2i(2, 2)
 grounded = true
 itemName = "Research Station"
-desc = "Used to craft more powerful
-trinkets by combining them."
+desc = "used to combine
+trinkets
+\"Smells... Handy...\""
 texture = ExtResource("2_6icjt")

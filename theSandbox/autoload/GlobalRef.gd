@@ -58,6 +58,9 @@ var claimedPraffinBossPrize :bool = false
 var claimedWormBossPrize :bool = false
 var claimedFinalBossPrize :bool = false
 
+var claimedCompass :bool = false
+var claimedClock :bool = false
+
 signal newDay
 
 var playerGravityOverride :int = -1
@@ -96,6 +99,9 @@ func clearEverything():
 	claimedPraffinBossPrize = false
 	claimedWormBossPrize = false
 	claimedFinalBossPrize = false
+	claimedClock = false
+	claimedCompass = false
+	isFireflyNight = true
 
 func _process(delta):
 	#if globalTick%20==0 and player!=null:

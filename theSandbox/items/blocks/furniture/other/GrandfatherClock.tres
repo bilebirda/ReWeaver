@@ -9,4 +9,6 @@ blockID = 126
 size = Vector2i(1, 3)
 grounded = true
 itemName = "Grandfather Clock"
+desc = "right click to see current time
+\"Sounds... Cool...\""
 texture = ExtResource("2_8vg70")

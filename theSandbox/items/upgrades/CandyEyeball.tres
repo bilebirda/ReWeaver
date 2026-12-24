@@ -1,16 +1,15 @@
-[gd_resource type="Resource" script_class="ItemPermanentUpgrade" load_steps=3 format=3 uid="uid://dxjmedj7hkgfw"]
+[gd_resource type="Resource" script_class="ItemPermanentUpgrade" format=3 uid="uid://dxjmedj7hkgfw"]
 
-[ext_resource type="Script" path="res://item_resources/item_classes/ItemPermanentUpgrade.gd" id="1_lxca8"]
+[ext_resource type="Script" uid="uid://bir6rp4pitvbd" path="res://item_resources/item_classes/ItemPermanentUpgrade.gd" id="1_lxca8"]
 [ext_resource type="Texture2D" uid="uid://d8dyiorgwr41" path="res://items/upgrades/candyEyeball.png" id="2_i6upr"]
 
 [resource]
 script = ExtResource("1_lxca8")
 upgradeToBestow = 2
 itemName = "Candy Eyeball"
-subtext = ""
-desc = "congrats !
-Click to eat !"
+desc = "+100 maximum health
+right click to use
+\"Tasty!\""
 texture = ExtResource("2_i6upr")
 maxStackSize = 1
-clickToUse = false
 infiniteReach = true

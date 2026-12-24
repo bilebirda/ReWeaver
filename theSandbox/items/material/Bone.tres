@@ -6,4 +6,5 @@
 [resource]
 script = ExtResource("1_kickk")
 itemName = "Bone"
+desc = "\"Makes a hollow sound\""
 texture = ExtResource("2_87mtr")

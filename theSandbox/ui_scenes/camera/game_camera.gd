@@ -2,7 +2,7 @@ extends Camera2D
 
 @onready var map = $SystemMap
 @onready var mapbg = $ColorRect2
-@onready var compass = $Compass
+@onready var compass = $Compass/Compass
 
 # background stuff
 @onready var bgHolder = $Backgrounds/bgHolder
@@ -11,6 +11,26 @@ var bgtween :Tween = null
 
 func _ready():
 	GlobalRef.camera = self
+	PlayerData.connect("armorUpdated",compassClockUpdate)
+
+func compassClockUpdate():
+	$Compass.visible=GlobalRef.claimedCompass
+	$Clock.visible=GlobalRef.claimedClock
+
+func _process(delta: float):
+	if not GlobalRef.claimedClock:
+		return
+	$Clock/Clock.rotation=GlobalRef.currentTime * (PI*2) - (PI*0.5) 
+	if GlobalRef.currentTime == 0.0 or GlobalRef.currentTime == 0.5:
+		clockDingDingDing()
+
+func clockDingDingDing():
+	var sc = 1.3
+	SoundManager.playSound("inventory/clockSmall",GlobalRef.player.global_position,0.1)
+	$Clock.modulate=Color(2.454, 2.454, 2.454, 1.0)
+	#$Clock.scale=Vector2(sc,sc)
+	get_tree().create_tween().tween_property($Clock,"modulate",Color(1.0, 1.0, 1.0, 1.0),0.5)
+	#get_tree().create_tween().tween_property($Clock,"scale",Vector2(1.0,1.0),0.5)
 
 func cpass(motion):
 	compass.rotation = -rotation

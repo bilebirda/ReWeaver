@@ -8,6 +8,8 @@ script = ExtResource("1_x1q3d")
 blockID = 94
 size = Vector2i(1, 1)
 itemName = "Soldering Iron"
-desc = "Used to craft wires and other
-electrical doohickies"
+desc = "used to craft electrical 
+doohickies
+\"Sometimes it's better to not
+taste\""
 texture = ExtResource("2_00xe3")

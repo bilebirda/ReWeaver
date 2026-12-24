@@ -7,4 +7,5 @@
 script = ExtResource("1_fd7bo")
 blockID = 3
 itemName = "Dirt"
+desc = "\"Smells like worms\""
 texture = ExtResource("2_7dfe1")

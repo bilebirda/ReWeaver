@@ -6,4 +6,5 @@
 [resource]
 script = ExtResource("1_7s8ec")
 itemName = "Gold Ore"
+desc = "\"Smells like riches\""
 texture = ExtResource("2_jux5f")

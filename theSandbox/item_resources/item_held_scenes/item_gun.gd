@@ -59,6 +59,7 @@ func fire(delta):
 	if randf()>=itemData.chanceToSaveAmmo:
 		PlayerData.consumeFromSlots([i[1]],itemData.shotCount)
 	PlayerData.emit_signal("updateInventory")
+	
 	var hahapeepee = 0
 	while hahapeepee != itemData.shotCount:
 		hahapeepee += 1

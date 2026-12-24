@@ -6,4 +6,5 @@
 [resource]
 script = ExtResource("1_mw10o")
 itemName = "Wax"
+desc = "\"Smells like candles\""
 texture = ExtResource("2_iskey")

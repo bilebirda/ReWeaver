@@ -9,5 +9,6 @@ blockID = 78
 size = Vector2i(1, 2)
 grounded = true
 itemName = "Magic Infuser"
-desc = "Crafts magical items"
+desc = "used for crafting magical items
+\"Tastes like magic\""
 texture = ExtResource("2_bi4pd")

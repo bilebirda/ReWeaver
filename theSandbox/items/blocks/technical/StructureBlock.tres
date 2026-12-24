@@ -1,6 +1,6 @@
-[gd_resource type="Resource" script_class="ItemTypeBlock" load_steps=3 format=3 uid="uid://ba3mrjq2rhuox"]
+[gd_resource type="Resource" script_class="ItemTypeBlock" format=3 uid="uid://ba3mrjq2rhuox"]
 
-[ext_resource type="Script" path="res://item_resources/item_classes/ItemTypeBlock.gd" id="1_rjlly"]
+[ext_resource type="Script" uid="uid://bjpmmjm6q1wfa" path="res://item_resources/item_classes/ItemTypeBlock.gd" id="1_rjlly"]
 [ext_resource type="Texture2D" uid="uid://c35b5nj7xwvr1" path="res://items/blocks/technical/structure.png" id="2_52tvw"]
 
 [resource]
@@ -8,9 +8,9 @@ script = ExtResource("1_rjlly")
 blockID = 54
 multiTileId = 3
 itemName = "Structure Block"
-subtext = ""
-desc = ""
+desc = "creative only
+used for spawning structures
+\"Smells like debug\""
 texture = ExtResource("2_52tvw")
 maxStackSize = 99
 clickToUse = true
-infiniteReach = false

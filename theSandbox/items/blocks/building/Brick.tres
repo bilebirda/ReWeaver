@@ -7,4 +7,5 @@
 script = ExtResource("1_03muq")
 blockID = 89
 itemName = "Brick"
+desc = "\"Brick...\""
 texture = ExtResource("2_nmepj")

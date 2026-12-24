@@ -7,4 +7,5 @@
 script = ExtResource("1_ttnq5")
 blockID = 120
 itemName = "Shelf"
+desc = "\"Cannot climb that...\""
 texture = ExtResource("2_u5qtv")

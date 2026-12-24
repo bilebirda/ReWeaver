@@ -7,4 +7,5 @@
 script = ExtResource("1_f135m")
 blockID = 124
 itemName = "Chain"
+desc = "\"Lanterns look better with it\""
 texture = ExtResource("2_u3wps")

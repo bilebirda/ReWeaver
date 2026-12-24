@@ -7,4 +7,6 @@
 script = ExtResource("1_gs7o6")
 blockID = 2
 itemName = "Stone"
+desc = "\"Smells like caves. Tastes like 
+caves.\""
 texture = ExtResource("2_fk7ju")

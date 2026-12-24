@@ -428,7 +428,7 @@ var data = {
 	3222:load("res://items/tools/explosives/stickyDynamite.tres"),
 	
 	3223:load("res://items/vanity/miscacc/KuzyaPants.tres"),
-	
+	##Start of reweaved items
 	3224:load("res://items/armors/iron/IronHelmetRed.tres"),
 	3225:load("res://items/armors/iron/IronHelmetBlue.tres"),
 	
@@ -463,6 +463,9 @@ var data = {
 	#3249:load(),
 	
 	3260:load("res://items/weapons/staffs/buglighter/buglighter.tres"),
+	
+	3261:load("res://items/upgrades/Compass.tres"),
+	3262:load("res://items/upgrades/Clock.tres"),
 	
 	# chairs 6000 - 6049
 	6000:load("res://items/blocks/furniture/chairs/WoodenChair.tres"),
@@ -510,6 +513,7 @@ var heldItemAnims = {
 	"itemSling": load("res://item_resources/item_held_scenes/item_slingshot.tscn"),
 	"itemStaff": load("res://item_resources/item_held_scenes/item_staff.tscn"),
 	"itemSpear": load("res://item_resources/item_held_scenes/item_spear.tscn"),
+	"itemSwingNew" : load("res://item_resources/item_held_scenes/item_swing_new.tscn"),
 }
 
 func matchItemAnimation(id):
@@ -538,6 +542,8 @@ func matchItemAnimation(id):
 		return "itemSling"
 	if d is ItemSpear:
 		return "itemSpear"
+	if d is ItemDamageNew:
+		return "itemSwingNew"
 	
 	return null
 

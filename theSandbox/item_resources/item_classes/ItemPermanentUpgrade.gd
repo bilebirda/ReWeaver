@@ -1,7 +1,7 @@
 extends Item
 class_name ItemPermanentUpgrade
 
-enum upgradeEnum {PRAFFINBOSS,WORMBOSS,FINALBOSS}
+enum upgradeEnum {PRAFFINBOSS,WORMBOSS,FINALBOSS,COMPASS,CLOCK}
 @export var upgradeToBestow :upgradeEnum
 
 func onUse(tileX:int,tileY:int,planetDir:int,planet,lastTile:Vector2):
@@ -26,6 +26,18 @@ func onUse(tileX:int,tileY:int,planetDir:int,planet,lastTile:Vector2):
 				PlayerData.emit_signal("armorUpdated")
 				PlayerData.consumeSelected()
 				GlobalRef.player.healthComponent.heal(100, 0)
+				GlobalRef.player.spawnGiftParticle()
+		upgradeEnum.COMPASS:
+			if !GlobalRef.claimedCompass:
+				GlobalRef.claimedCompass = true
+				PlayerData.emit_signal("armorUpdated")
+				PlayerData.consumeSelected()
+				GlobalRef.player.spawnGiftParticle()
+		upgradeEnum.CLOCK:
+			if !GlobalRef.claimedClock:
+				GlobalRef.claimedClock = true
+				PlayerData.emit_signal("armorUpdated")
+				PlayerData.consumeSelected()
 				GlobalRef.player.spawnGiftParticle()
 	
 	if Network.isMultiplayerGame and !Network.is_host:

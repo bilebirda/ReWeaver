@@ -18,4 +18,5 @@ frame_2/duration = 0.33
 script = ExtResource("1_hcebl")
 blockID = 73
 itemName = "Firefly Jar"
+desc = "\"Poor thing\""
 texture = SubResource("AnimatedTexture_4yd4r")

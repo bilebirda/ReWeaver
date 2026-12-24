@@ -9,5 +9,6 @@ blockID = 20
 size = Vector2i(2, 1)
 grounded = true
 itemName = "Work Bench"
-desc = "crafts basic items"
+desc = "used for basic crafting
+\"Let's Work and then Bench...!\""
 texture = ExtResource("2_fqda0")

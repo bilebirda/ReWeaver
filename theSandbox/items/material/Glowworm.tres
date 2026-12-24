@@ -6,4 +6,5 @@
 [resource]
 script = ExtResource("1_evsi2")
 itemName = "Luminous Sack"
+desc = "\"Still glowing\""
 texture = ExtResource("2_tepg0")

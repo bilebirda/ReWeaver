@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="ItemPermanentUpgrade" format=3 uid="uid://b7ia16upl5fw6"]
+
+[ext_resource type="Script" uid="uid://bir6rp4pitvbd" path="res://item_resources/item_classes/ItemPermanentUpgrade.gd" id="1_gkh3r"]
+[ext_resource type="Texture2D" uid="uid://f031vvhngjyy" path="res://items/upgrades/compass.png" id="2_l2byr"]
+
+[resource]
+script = ExtResource("1_gkh3r")
+upgradeToBestow = 3
+itemName = "Compass"
+desc = "allows to see current
+gravitation
+right click to use
+\"Curious!\""
+texture = ExtResource("2_l2byr")
+maxStackSize = 1
+infiniteReach = true
+metadata/_custom_type_script = "uid://bir6rp4pitvbd"

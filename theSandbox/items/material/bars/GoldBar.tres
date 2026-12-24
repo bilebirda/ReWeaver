@@ -7,4 +7,5 @@
 script = ExtResource("1_no2s4")
 blockID = 30
 itemName = "Gold Bar"
+desc = "\"Not all gold that shines...\""
 texture = ExtResource("2_f4loq")

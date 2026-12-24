@@ -7,4 +7,5 @@
 script = ExtResource("1_5mmsp")
 blockID = 25
 itemName = "Ladder"
+desc = "\"Up and down\""
 texture = ExtResource("2_rnu8e")

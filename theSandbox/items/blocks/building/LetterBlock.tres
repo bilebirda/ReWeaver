@@ -7,5 +7,6 @@
 script = ExtResource("1_k66rc")
 blockID = 62
 itemName = "Letter"
-desc = "right click to change letter"
+desc = "right click to change letter
+\"Shake the spear\""
 texture = ExtResource("2_v25hs")

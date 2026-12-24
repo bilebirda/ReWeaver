@@ -7,4 +7,6 @@
 script = ExtResource("1_onpts")
 blockID = 33
 itemName = "Wooden Chest"
+desc = "right click to open
+\"An item frame, but better\""
 texture = ExtResource("2_apjhx")

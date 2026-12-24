@@ -7,5 +7,6 @@
 script = ExtResource("1_a3203")
 blockID = 139
 itemName = "Shop Computer"
-desc = "Use this to purchase items"
+desc = "used for purchasing items
+\"Better check reviews\""
 texture = ExtResource("2_dkukh")

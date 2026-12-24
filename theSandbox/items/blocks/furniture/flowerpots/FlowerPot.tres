@@ -7,6 +7,9 @@
 script = ExtResource("1_wt5ho")
 blockID = 123
 itemName = "Flower Pot"
-desc = "Right click with a plant
-to place it in the pot"
+desc = "right click with a plant
+to place it inside
+\"Does not smell. 
+Does not taste.
+Sounds. Like pottery.\""
 texture = ExtResource("2_pyio0")
